@@ -1,0 +1,480 @@
+/* ============================================================
+   TWIN'S HAIR — Responsive Breakpoints
+   Multi-device compatibility: 380px, 480px, 768px, 1024px, 1025px+
+   ============================================================ */
+
+/* ============================================================
+   TABLETTES ET MOINS — max-width: 1024px
+   ============================================================ */
+@media (max-width: 1024px) {
+
+    /* --- Typographie et Layout Globaux --- */
+    h1 {
+        font-size: var(--fs-4xl);
+    }
+
+    .container {
+        padding: 0 32px;
+    }
+
+    .hero h1 {
+        font-size: var(--fs-4xl);
+    }
+
+    /* --- Grilles Générales --- */
+    .services-grid,
+    .contact-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .products-grid,
+    .stats-grid,
+    .mosaic-grid,
+    .testimonials-grid,
+    .catalogue-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mosaic-item {
+        grid-column: span 1 !important;
+        grid-row: span 1 !important;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-xl);
+    }
+
+    /* --- Catalogue --- */
+    .catalogue-layout {
+        grid-template-columns: 220px 1fr;
+        gap: var(--space-lg);
+    }
+
+    /* --- Nouvelles Sections --- */
+    .container-split {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    /* --- Formulaires --- */
+    .form-page-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ============================================================
+   GRANDS TÉLÉPHONES ET TABLETTES PORTRAIT — max-width: 768px
+   ============================================================ */
+@media (max-width: 768px) {
+
+    /* --- Typographie --- */
+    h1 {
+        font-size: var(--fs-3xl);
+    }
+
+    h2 {
+        font-size: var(--fs-2xl);
+    }
+
+    h3 {
+        font-size: var(--fs-xl);
+    }
+
+    .section {
+        padding: var(--space-2xl) 0;
+    }
+
+    .container {
+        padding: 0 24px;
+        max-width: 100vw;
+        overflow-x: clip;
+    }
+
+    /* --- Header & Navigation Mobile --- */
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-list {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        max-width: 320px;
+        height: 100vh;
+        background: rgba(5, 5, 5, 0.95);
+        backdrop-filter: blur(30px);
+        -webkit-backdrop-filter: blur(30px);
+        border-left: 1px solid var(--color-border);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: calc(var(--header-height) + var(--space-lg)) var(--space-lg) var(--space-lg);
+        gap: var(--space-xs);
+        transition: right var(--transition-base);
+        z-index: 1000;
+    }
+
+    .nav-list.open {
+        right: 0;
+    }
+
+    .nav-link {
+        font-size: var(--fs-base);
+        padding: var(--space-sm) 0;
+        width: 100%;
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .nav-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6);
+        z-index: 999;
+    }
+
+    .nav-overlay.show {
+        display: block;
+    }
+
+    /* --- Hero --- */
+    .hero {
+        min-height: 60vh;
+        height: 60vh;
+        width: 100vw;
+        overflow: hidden;
+        padding-top: var(--header-height);
+    }
+
+    .hero-overlay {
+        background: rgba(0, 0, 0, 0.65);
+    }
+
+    /* Overlay plus sombre sur mobile */
+    .hero h1 {
+        font-size: var(--fs-2xl);
+        text-align: center;
+    }
+
+    .hero p {
+        font-size: var(--fs-sm);
+        text-align: center;
+    }
+
+    .hero-content {
+        padding: var(--space-lg) var(--space-sm);
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    /* --- Boutons globaux mobile --- */
+    .btn {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+        display: flex;
+    }
+
+    /* --- Bandeau Défilant --- */
+    .marquee-text {
+        font-size: var(--fs-sm);
+    }
+
+    /* --- Grilles Mobiles --- */
+    .services-grid,
+    .why-us-grid,
+    .testimonials-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mosaic-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 250px;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    .catalogue-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-md);
+    }
+
+    .product-info {
+        padding: var(--space-sm);
+    }
+
+    .product-name {
+        font-size: var(--fs-base);
+    }
+
+    /* --- Styles Produit Spécifiques Mobile --- */
+    /* Agrandir l'image des produits sur mobile pour mieux les voir */
+    .product-image {
+        padding-top: 130%;
+    }
+
+    .product-price {
+        font-size: var(--fs-lg);
+        font-weight: 600;
+    }
+
+    .btn-cart {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Bouton commander pleine largeur sur les cards */
+
+    /* --- Footer --- */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* --- Catalogue Layout --- */
+    .catalogue-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-sidebar {
+        position: static;
+        display: flex;
+        overflow-x: auto;
+        flex-wrap: nowrap;
+        padding-bottom: var(--space-sm);
+        padding-top: var(--space-xs);
+        gap: var(--space-sm);
+        background: transparent;
+        border: none;
+        align-items: center;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .filter-sidebar::-webkit-scrollbar {
+        height: 4px;
+    }
+
+    .filter-group {
+        min-width: max-content;
+        margin-bottom: 0;
+    }
+
+    .filter-options {
+        display: flex;
+        gap: var(--space-xs);
+        flex-direction: row;
+    }
+
+    .filter-title {
+        margin-bottom: 0;
+        margin-right: var(--space-sm);
+        display: inline-block;
+    }
+
+    .filter-toggle-mobile {
+        display: none;
+    }
+
+    /* On affiche la sidebar en mode defilement horizontal natif plutot qu'un bouton */
+
+    /* --- Notifications Pop-up --- */
+    .popup-notification {
+        width: 90%;
+        max-width: 320px;
+        bottom: 80px;
+        left: 5%;
+        padding: var(--space-sm);
+    }
+
+    .popup-notification-content h4 {
+        font-size: var(--fs-sm);
+    }
+
+    .popup-notification-content p {
+        font-size: var(--fs-xs);
+    }
+
+    /* --- Formulaires --- */
+    .form-row {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .form-container {
+        padding: var(--space-md);
+        width: 100%;
+    }
+
+    .btn.form-submit {
+        width: 100%;
+    }
+
+    /* --- Contact --- */
+    .map-container {
+        height: 300px;
+        width: 100%;
+    }
+
+    .map-container iframe {
+        height: 300px !important;
+        width: 100% !important;
+    }
+
+    /* --- Page header --- */
+    .page-header {
+        padding-top: calc(var(--header-height) + var(--space-xl));
+        padding-bottom: var(--space-lg);
+    }
+
+    .page-header h1 {
+        font-size: var(--fs-2xl);
+    }
+
+    /* --- WhatsApp button & Back to Top --- */
+
+    .back-to-top {
+        width: 45px;
+        height: 45px;
+        bottom: 1.5rem;
+        right: calc(1.5rem + 60px);
+    }
+}
+
+/* ============================================================
+   TÉLÉPHONES NORMAUX — max-width: 480px
+   ============================================================ */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .hero h1 {
+        font-size: var(--fs-xl);
+    }
+
+    .hero-buttons .btn {
+        min-height: 48px;
+    }
+
+    /* Ajustement boutons hero */
+
+    /* Compteurs parfaits en 2 colonnes */
+    .stat-number {
+        font-size: var(--fs-xl);
+    }
+
+    .stat-label {
+        font-size: var(--fs-xs);
+    }
+
+    .popup-notification {
+        width: calc(100% - 2rem);
+        left: 1rem;
+        bottom: 5rem;
+        /* Juste au dessus du bouton whatsapp */
+    }
+}
+
+/* ============================================================
+   PETITS TÉLÉPHONES — max-width: 375px
+   ============================================================ */
+@media (max-width: 375px) {
+    html {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    h1 {
+        font-size: var(--fs-2xl);
+    }
+
+    .page-header h1 {
+        font-size: var(--fs-xl);
+    }
+
+    .hero h1 {
+        font-size: var(--fs-lg);
+    }
+
+    /* Compteurs ajustés */
+    .stats-grid {
+        gap: var(--space-xs);
+    }
+
+    .stat-number {
+        font-size: var(--fs-lg);
+    }
+}
+
+/* ============================================================
+   DESKTOP STANDARD — min-width: 1025px
+   ============================================================ */
+@media (min-width: 1025px) {
+    .catalogue-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 5rem;
+    }
+}
+
+/* ============================================================
+   GRAND DESKTOP — min-width: 1400px
+   ============================================================ */
+@media (min-width: 1400px) {
+    :root {
+        --max-width: 1400px;
+    }
+
+    .catalogue-container {
+        max-width: 1500px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-xl);
+    }
+
+    .catalogue-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-xl);
+    }
+}

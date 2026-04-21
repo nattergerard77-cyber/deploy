@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="logo_twins_hair.png">
+    <link rel="apple-touch-icon" href="logo_twins_hair.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Contactez-nous – Twin's Hair Abidjan Yopougon Ouagadougou</title>
+    <meta name="description" content="Contactez Twin's Hair : boutique Riviera Cocody (07 77 95 44 72), Yopougon (07 77 76 42 40), Ouagadougou (44 24 63 33). Disponible sur WhatsApp 7j/7.">
+    <meta name="keywords" content="contact Twin's Hair, perruque Riviera Cocody, perruque Yopougon, perruque Ouagadougou, WhatsApp perruque Abidjan">
+    <meta name="author" content="Twin's Hair">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://twinshair.ci/contact.html">
+    <meta property="og:title" content="Contactez-nous – Twin's Hair Abidjan Yopougon Ouagadougou">
+    <meta property="og:description" content="Contactez Twin's Hair : Riviera Cocody, Yopougon, Ouagadougou. Disponible sur WhatsApp 7j/7.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://twinshair.ci/contact.html">
+    <meta property="og:image" content="https://twinshair.ci/logo_twins_hair.png">
+    <meta property="og:site_name" content="Twin's Hair">
+    <meta property="og:locale" content="fr_CI">
+    <meta name="geo.region" content="CI">
+    <meta name="geo.placename" content="Abidjan">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --color-gold: #C9A84C;
+            --color-text: #EDE5D0;
+            --bg-dark: #060606;
+            --bg-darker: #0c0c0c;
+            --whatsapp-green: #25D366;
+            --font-serif: 'Cormorant Garamond', serif;
+            --font-sans: 'Montserrat', sans-serif;
+            --error-red: #E24B4A;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--color-text);
+            padding-bottom: 80px;
+        }
+
+        /* ----- NAVBAR ----- */
+        .navbar {
+            position: fixed; top: 0; left: 0; right: 0;
+            height: 60px; background: rgba(6, 6, 6, 0.97);
+            border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 40px; z-index: 1000; backdrop-filter: blur(10px);
+        }
+        .navbar-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+        .brand-icon { width: 36px; height: 36px; background: var(--color-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #000; font-weight: 700; font-family: var(--font-serif); }
+        .brand-text { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 600; }
+        .navbar-nav { display: flex; gap: 30px; list-style: none; height: 100%; }
+        .nav-link { text-decoration: none; color: rgba(255,255,255,0.6); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 500; transition: 0.3s; display: flex; align-items: center; height: 100%; border-bottom: 2px solid transparent; }
+        .nav-link:hover, .nav-link.active { color: var(--color-gold); }
+        .nav-link.active { border-bottom: 2px solid var(--color-gold); }
+        
+        .navbar-actions { display: flex; align-items: center; gap: 15px; }
+        .btn-wa-header { display: flex; align-items: center; gap: 8px; background: var(--whatsapp-green); color: #fff; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; transition: 0.3s; }
+        .btn-wa-header:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(37,211,102,0.3); }
+        .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 5px; color: var(--color-gold); font-size: 1.5rem; }
+
+        /* ----- HERO ----- */
+        .hero { position: relative; height: 200px; margin-top: 60px; display: flex; align-items: center; justify-content: center; text-align: center; flex-direction: column; background: linear-gradient(135deg, #090909, #020202); border-bottom: 1px solid rgba(201,168,76,0.1); }
+        .hero-title { font-family: var(--font-serif); font-size: 3.5rem; color: var(--color-gold); margin-bottom: 10px; line-height: 1;}
+        .hero-line { color: var(--color-gold); margin-bottom: 10px; font-size: 1.2rem; }
+        .hero-sub { color: rgba(237,229,208,0.7); font-weight: 300; font-size: 1rem; }
+
+        /* ── CONTACT CARDS ── */
+        .contact-card {
+            background: #141414;
+            border: 1.5px solid #2a2a2a;
+            border-radius: 18px;
+            padding: 48px 36px;
+            width: 260px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            text-decoration: none;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-4px);
+        }
+
+        /* Icone wrap */
+        .card-icon-wrap {
+            width: 64px;
+            height: 64px;
+            background: #2a2a2a;
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+        }
+        .contact-card:hover .card-icon-wrap {
+            transform: scale(1.08);
+        }
+
+        /* Textes */
+        .card-title {
+            font-family: Georgia, serif;
+            font-size: 18px;
+            color: #C9A84C;
+            margin-bottom: 10px;
+            font-weight: 400;
+        }
+        .card-value {
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+        .card-sub {
+            font-size: 13px;
+            color: #888888;
+            line-height: 1.5;
+        }
+
+        /* CARTE 1 — WhatsApp : glow vert permanent */
+        .card-wa {
+            border-color: #25D366;
+            animation: glowWa 2.5s ease-in-out infinite;
+        }
+        @keyframes glowWa {
+            0%, 100% { box-shadow: 0 0 8px 2px rgba(37,211,102,0.15); border-color: rgba(37,211,102,0.4); }
+            50% { box-shadow: 0 0 24px 6px rgba(37,211,102,0.35); border-color: rgba(37,211,102,0.9); }
+        }
+
+        /* CARTE 2 — Instagram : glow couleurs au hover */
+        .card-ig { border-color: #2a2a2a; }
+        .card-ig:hover {
+            animation: glowIg 2s ease-in-out infinite;
+        }
+        @keyframes glowIg {
+            0% { border-color: #F77737; box-shadow: 0 0 20px 4px rgba(247,119,55,0.3); }
+            33% { border-color: #E1306C; box-shadow: 0 0 20px 4px rgba(225,48,108,0.3); }
+            66% { border-color: #C13584; box-shadow: 0 0 20px 4px rgba(193,53,132,0.3); }
+            100% { border-color: #F77737; box-shadow: 0 0 20px 4px rgba(247,119,55,0.3); }
+        }
+
+        /* CARTE 3 — Facebook : glow bleu au hover */
+        .card-fb { border-color: #2a2a2a; }
+        .card-fb:hover {
+            border-color: #1877F2;
+            animation: glowFb 2s ease-in-out infinite;
+        }
+        @keyframes glowFb {
+            0%, 100% { box-shadow: 0 0 10px 3px rgba(24,119,242,0.2); border-color: rgba(24,119,242,0.5); }
+            50% { box-shadow: 0 0 24px 6px rgba(24,119,242,0.4); border-color: rgba(24,119,242,1); }
+        }
+
+        /* RESPONSIVE mobile */
+        @media (max-width: 768px) {
+            .contact-card {
+                width: 100%;
+                padding: 32px 24px;
+            }
+        }
+        @media (max-width: 360px) {
+            .contact-channels { gap: 8px; padding: 16px 12px; }
+            .ch-card { padding: 14px 6px; border-radius: 12px; }
+            .ch-icon { font-size: 22px; }
+            .ch-name { font-size: 0.55rem; }
+            .ch-val { font-size: 0.48rem; }
+        }
+
+        /* ----- MAIN COLUMNS ----- */
+        .contact-container { max-width: 1200px; margin: 0 auto 60px; padding: 0 20px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; }
+        
+        /* LEFT: FORM */
+        .form-card { background: var(--bg-darker); border: 1px solid var(--color-gold); border-radius: 12px; padding: 40px; }
+        .form-title { font-family: var(--font-serif); font-size: 2rem; color: #fff; margin-bottom: 30px; }
+        
+        .input-group { margin-bottom: 25px; }
+        .input-group label { display: block; font-size: 0.85rem; color: rgba(237,229,208,0.8); margin-bottom: 8px; font-weight: 600; }
+        .input-group input, .input-group textarea { width: 100%; background: #151515; border: 1px solid rgba(201,168,76,0.2); border-radius: 8px; padding: 14px; color: #fff; font-family: var(--font-sans); outline: none; transition: 0.3s; font-size: 0.95rem; }
+        .input-group input:focus, .input-group textarea:focus { border-color: var(--color-gold); box-shadow: 0 0 10px rgba(201,168,76,0.1); }
+        
+        .error-msg { color: var(--error-red); font-size: 0.75rem; margin-top: 5px; display: none; font-weight: 600; }
+        
+        .btn-submit-wa { background: var(--whatsapp-green); color: #fff; border: none; width: 100%; padding: 18px; border-radius: 8px; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: 0.3s; font-family: var(--font-sans); display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 10px; }
+        .btn-submit-wa:hover { background: #20BA56; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(37,211,102,0.3); }
+
+        /* RIGHT: BOUTIQUES */
+        .btqs-card { background: var(--bg-darker); border: 1px solid rgba(255,255,255,0.05); border-radius: 12px; padding: 30px; margin-bottom: 30px; }
+        .btqs-title { font-family: var(--font-serif); font-size: 1.5rem; color: var(--color-gold); margin-bottom: 20px; border-bottom: 1px solid rgba(201,168,76,0.15); padding-bottom: 10px; }
+        
+        .btq-item { margin-bottom: 25px; padding-bottom: 25px; border-bottom: 1px solid rgba(255,255,255,0.05); }
+        .btq-item:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+        
+        .btq-head { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+        .btq-flag { font-size: 1.2rem; }
+        .btq-name { color: #fff; font-family: var(--font-serif); font-size: 1.4rem; }
+        .btq-infos { font-size: 0.9rem; color: rgba(237,229,208,0.7); margin-bottom: 15px; line-height: 1.6; }
+        
+        .btn-wa-btq { display: inline-flex; align-items: center; gap: 8px; background: rgba(37,211,102,0.1); color: var(--whatsapp-green); border: 1px solid rgba(37,211,102,0.3); padding: 8px 16px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; text-decoration: none; transition: 0.3s; }
+        .btn-wa-btq:hover { background: var(--whatsapp-green); color: #fff; }
+
+        /* ----- FOOTER ----- */
+        .footer { background: #000; border-top: 1px solid rgba(201,168,76,0.2); padding: 80px 40px 40px; margin-top: 60px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; max-width: 1400px; margin: 0 auto; margin-bottom: 60px; }
+        .footer-col h4 { color: var(--color-gold); text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; margin-bottom: 25px; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 15px; }
+        .footer-links a { color: rgba(237,229,208,0.6); text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+        .footer-links a:hover { color: var(--color-gold); }
+        .footer-copy { text-align: center; color: rgba(237,229,208,0.3); font-size: 0.8rem; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.05); }
+
+        /* ----- BOTTOM NAV (Mobile) ----- */
+        .bottom-nav { display: none; position: fixed; bottom: 0; left: 0; width: 100%; background: rgba(6,6,6,0.98); border-top: 1px solid rgba(201,168,76,0.12); z-index: 1000; backdrop-filter: blur(10px); padding: 10px 8px 18px; }
+        .b-nav-container { display: flex; justify-content: space-around; align-items: flex-end; position: relative; }
+        .b-nav-item { display: flex; flex-direction: column; align-items: center; gap: 5px; flex: 1; text-decoration: none; cursor: pointer; background: none; border: none; padding: 0; }
+        .b-nav-circle { width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; transition: all 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+        .b-nav-item.active .b-nav-circle { background: linear-gradient(135deg, #E2C97E, #C9A84C); border: none; box-shadow: 0 4px 16px rgba(201,168,76,0.35); transform: translateY(-3px); }
+        .b-nav-item svg { color: rgba(255,255,255,0.35); transition: 0.3s; }
+        .b-nav-item.active svg { color: #000; }
+        .b-nav-label { font-size: 7px; text-transform: uppercase; letter-spacing: 0.8px; color: rgba(255,255,255,0.3); font-weight: 600; transition: 0.3s; }
+        .b-nav-item.active .b-nav-label { color: #C9A84C; }
+        /* Commander — surélevé */
+        .b-nav-center { display: flex; flex-direction: column; align-items: center; gap: 5px; flex: 1; text-decoration: none; cursor: pointer; }
+        .b-nav-center-circle { width: 54px; height: 54px; border-radius: 50%; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; margin-top: -16px; transition: all 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+        .b-nav-center.active .b-nav-center-circle { background: linear-gradient(135deg, #E2C97E, #C9A84C); border: none; box-shadow: 0 6px 20px rgba(201,168,76,0.45); transform: translateY(-4px); }
+        .b-nav-center svg { color: rgba(255,255,255,0.35); transition: 0.3s; }
+        .b-nav-center.active svg { color: #000; }
+        .b-nav-center-label { font-size: 7px; text-transform: uppercase; letter-spacing: 0.8px; color: rgba(255,255,255,0.3); font-weight: 600; transition: 0.3s; }
+        .b-nav-center.active .b-nav-center-label { color: #C9A84C; }
+
+
+        /* ----- RESPONSIVE ----- */
+        @media(max-width: 900px) {
+            .navbar-nav { display: none; }
+            .hamburger { display: block; }
+            .contact-container { grid-template-columns: 1fr; gap: 30px; }
+            .footer-grid { grid-template-columns: repeat(2, 1fr); }
+            .hero-title { font-size: 2.8rem; }
+        }
+        @media (max-width: 768px) {
+            body { padding-bottom: 70px; }
+            .navbar { padding: 0 16px; height: 56px; }
+            .btn-wa-header span { display: none; }
+            .btn-wa-header { padding: 8px; border-radius: 50%; }
+            .btn-wa-header svg { margin: 0; }
+        
+            /* HERO */
+            .hero { height: 160px; margin-top: 56px; }
+            .hero-title { font-size: 1.8rem; }
+            .hero-sub { font-size: 0.85rem; padding: 0 16px; }
+        
+        
+            /* LAYOUT */
+            .contact-container { grid-template-columns: 1fr; gap: 20px; padding: 0 16px; margin-bottom: 40px; }
+        
+            /* FORM */
+            .form-card { padding: 20px 16px; }
+            .form-title { font-size: 1.5rem; margin-bottom: 20px; }
+            .two-cols { grid-template-columns: 1fr !important; gap: 0 !important; }
+            .input-group { margin-bottom: 18px; }
+            .input-group input,
+            .input-group textarea { padding: 12px; font-size: 0.9rem; }
+            .input-group label { font-size: 0.8rem; }
+        
+            /* BOUTON SUBMIT */
+            .btn-submit-wa { padding: 16px; font-size: 0.85rem; }
+        
+            /* BOUTIQUES */
+            .btqs-card { padding: 20px 16px; }
+            .btqs-title { font-size: 1.2rem; }
+            .btq-item { margin-bottom: 20px; padding-bottom: 20px; }
+            .btq-head { gap: 8px; margin-bottom: 8px; }
+            .btq-name { font-size: 1.2rem; }
+            .btq-infos { font-size: 0.85rem; margin-bottom: 12px; }
+            .btn-wa-btq { padding: 8px 14px; font-size: 0.8rem; }
+        
+            /* FOOTER */
+            .footer { padding: 40px 16px 20px; }
+            .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+        
+            /* BOTTOM NAV */
+            .bottom-nav { display: block; }
+        }
+        
+        /* Petits Android */
+        @media (max-width: 390px) {
+            .hero-title { font-size: 1.5rem; }
+            .form-card { padding: 16px 12px; }
+            .form-title { font-size: 1.3rem; }
+            .btn-submit-wa { font-size: 0.8rem; padding: 14px; }
+            .btqs-card { padding: 16px 12px; }
+            .input-group input,
+            .input-group textarea { padding: 10px; font-size: 0.85rem; }
+        }
+        
+        @media (max-width: 320px) {
+            .hero-title { font-size: 1.3rem; }
+            .form-title { font-size: 1.1rem; }
+            .btn-submit-wa { font-size: 0.75rem; padding: 12px; }
+            .btq-name { font-size: 1rem; }
+            .btn-wa-btq { font-size: 0.75rem; padding: 7px 12px; }
+        }
+        .two-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        .mobile-menu { display: none; position: fixed; top: 56px; left: 0; right: 0; background: rgba(6,6,6,0.98); border-bottom: 1px solid rgba(201,168,76,0.15); z-index: 999; padding: 20px; backdrop-filter: blur(10px); flex-direction: column; gap: 4px; }
+        .mobile-menu.open { display: flex; }
+        .mobile-menu a { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 500; padding: 14px 16px; border-radius: 8px; transition: 0.3s; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: space-between; }
+        .mobile-menu a:last-child { border-bottom: none; }
+        .mobile-menu a:hover, .mobile-menu a.active { color: #C9A84C; background: rgba(201,168,76,0.06); }
+        .mobile-menu a::after { content: '›'; font-size: 1.2rem; color: rgba(201,168,76,0.4); }
+        .hamburger.open { color: #C9A84C; }
+        html {
+            -webkit-text-size-adjust: 100%;
+            -moz-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+            touch-action: manipulation;
+        }
+        * {
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. NAVBAR -->
+    <nav class="navbar">
+        <a href="index.html" class="navbar-brand">
+            <img src="logo_twins_hair.png" alt="Twin's Hair" style="height:40px;width:auto;object-fit:contain;" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <div class="brand-icon" style="display:none;">TH</div>
+        </a>
+        <ul class="navbar-nav">
+            <li class="nav-item"><a href="index.html" class="nav-link">Accueil</a></li>
+            <li class="nav-item"><a href="catalogue.html" class="nav-link">Catalogue</a></li>
+            <li class="nav-item"><a href="commander.html" class="nav-link">Commander</a></li>
+            <li class="nav-item"><a href="rendez-vous.html" class="nav-link">Rendez-vous</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+            <a href="https://wa.me/2250777954472" class="btn-wa-header" target="_blank">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm5.472 12.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                <span>Contact Direct</span>
+            </a>
+            <button class="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <div class="hero">
+        <h1 class="hero-title">Contactez-Nous</h1>
+        <div class="hero-line">✦</div>
+        <p class="hero-sub">L'équipe Twin's Hair est à votre écoute</p>
+    </div>
+
+    <!-- SECTION CONTACT CARDS -->
+    <div style="background:#0a0a0a;border-radius:16px;padding:40px 20px;display:flex;flex-direction:row;justify-content:center;align-items:stretch;gap:24px;flex-wrap:wrap;margin: -40px 20px 40px;position:relative;z-index:10;">
+
+        <!-- CARTE 1 : WhatsApp -->
+        <a href="https://wa.me/2250777954472" target="_blank" style="text-decoration:none;">
+            <div class="contact-card card-wa">
+                <div class="card-icon-wrap">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="#C9A84C">
+                        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                    </svg>
+                </div>
+                <div class="card-title">Téléphone / WhatsApp</div>
+                <div class="card-value">07 77 95 44 72</div>
+                <div class="card-sub">Appel ou message WhatsApp</div>
+            </div>
+        </a>
+
+        <!-- CARTE 2 : Instagram -->
+        <a href="https://instagram.com/twins_hair_wigs_" target="_blank" style="text-decoration:none;">
+            <div class="contact-card card-ig">
+                <div class="card-icon-wrap">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="#C9A84C">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="#C9A84C" stroke-width="2"/>
+                        <circle cx="12" cy="12" r="4" fill="none" stroke="#C9A84C" stroke-width="2"/>
+                        <circle cx="17.5" cy="6.5" r="1.2" fill="#C9A84C"/>
+                    </svg>
+                </div>
+                <div class="card-title">Instagram</div>
+                <div class="card-value">@twins_hair_wigs_</div>
+                <div class="card-sub">Suivez nos dernières créations</div>
+            </div>
+        </a>
+
+        <!-- CARTE 3 : Facebook -->
+        <a href="https://www.facebook.com/twinshairimported" target="_blank" style="text-decoration:none;">
+            <div class="contact-card card-fb">
+                <div class="card-icon-wrap">
+                    <svg width="32" height="32" viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="12" fill="#C9A84C"/>
+                        <path d="M15.12 8H13.5c-.33 0-.5.17-.5.5V10h2.12l-.34 2H13v6h-2.5v-6H9V10h1.5V8.5C10.5 6.57 11.57 5.5 13.5 5.5c.83 0 1.62.07 2.12.12L15.12 8z" fill="#1a0e00"/>
+                    </svg>
+                </div>
+                <div class="card-title">Facebook</div>
+                <div class="card-value">Twin's hair</div>
+                <div class="card-sub">Rejoignez notre communauté</div>
+            </div>
+        </a>
+
+    </div>
+
+    <!-- 4. CONTENU PRINCIPAL -->
+    <div class="contact-container">
+        <!-- COLONNE GAUCHE (Formulaire) -->
+        <div class="form-card">
+            <h2 class="form-title">Envoyez-nous un message</h2>
+            <form id="contact-form">
+                <div class="two-cols">
+                    <div class="input-group">
+                        <label>Nom complet *</label>
+                        <input type="text" id="contact-name" placeholder="Ex: Awa Diomandé">
+                        <span class="error-msg" id="err-name">Veuillez renseigner votre nom complet</span>
+                    </div>
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" id="contact-email" placeholder="Ex: awa@email.com">
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Sujet *</label>
+                    <input type="text" id="contact-subject" placeholder="Ex: Renseignement sur une perruque">
+                    <span class="error-msg" id="err-subject">Veuillez renseigner l'objet de votre contact</span>
+                </div>
+
+                <div class="input-group">
+                    <label>Message *</label>
+                    <textarea id="contact-msg" rows="5" placeholder="Votre message..."></textarea>
+                    <span class="error-msg" id="err-msg">Veuillez écrire votre message</span>
+                </div>
+
+                <button type="submit" class="btn-submit-wa">
+                    ENVOYER VIA WHATSAPP
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm5.472 12.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                </button>
+            </form>
+        </div>
+
+        <!-- COLONNE DROITE (Boutiques) -->
+        <div class="sidebar">
+            <div class="btqs-card">
+                <h3 class="btqs-title">Nos Boutiques</h3>
+                
+                <div class="btq-item">
+                    <div class="btq-head">
+                        <span class="btq-flag">🇨🇮</span>
+                        <h4 class="btq-name">Riviera Cocody</h4>
+                    </div>
+                    <div class="btq-infos">
+                        Lun–Sam 9h–20h · 07 77 95 44 72
+                    </div>
+                    <a href="https://wa.me/2250777954472" class="btn-wa-btq" target="_blank">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm5.472 12.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                        Écrire à Riviera
+                    </a>
+                </div>
+
+                <div class="btq-item">
+                    <div class="btq-head">
+                        <span class="btq-flag">🇨🇮</span>
+                        <h4 class="btq-name">Yopougon</h4>
+                    </div>
+                    <div class="btq-infos">
+                        Lun–Sam 9h–19h · 07 77 76 42 40
+                    </div>
+                    <a href="https://wa.me/2250777764240" class="btn-wa-btq" target="_blank">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm5.472 12.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                        Écrire à Yopougon
+                    </a>
+                </div>
+
+                <div class="btq-item">
+                    <div class="btq-head">
+                        <span class="btq-flag">🇧🇫</span>
+                        <h4 class="btq-name">Ouaga 2000</h4>
+                    </div>
+                    <div class="btq-infos">
+                        Lun–Sam 8h–19h · +226 44 24 63 33
+                    </div>
+                    <a href="https://wa.me/22644246333" class="btn-wa-btq" target="_blank">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm5.472 12.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                        Écrire à Ouaga
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3 class="brand-text" style="color:var(--color-gold);margin-bottom:15px;text-transform:none;">Twin's Hair</h3>
+                <p style="color:rgba(237,229,208,0.6);font-size:0.85rem;line-height:1.6;">Spécialistes des perruques premium. Cheveux vietnamiens, indiens et burkinabés. Sublimer votre beauté naturelle est notre mission.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="catalogue.html">Catalogue</a></li>
+                    <li><a href="commander.html">Commander</a></li>
+                    <li><a href="rendez-vous.html">Prendre RDV</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Nos Boutiques</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Riviera, Abidjan</a></li>
+                    <li><a href="#">Yopougon, Abidjan</a></li>
+                    <li><a href="#">Ouagadougou, BF</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:contact@twinshair.com">contact@twinshair.com</a></li>
+                    <li><a href="tel:+2250777954472">+225 07 77 95 44 72</a></li>
+                    <li>Abidjan, Côte d'Ivoire</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copy">
+            &copy; 2026 Twin's Hair. Tous droits réservés.
+        </div>
+    </footer>
+
+    <!-- 6. BOTTOM NAV (Mobile) -->
+    <nav class="bottom-nav">
+        <div class="b-nav-container">
+            <a href="index.html" class="b-nav-item ">
+                <div class="b-nav-circle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <span class="b-nav-label">Accueil</span>
+            </a>
+            <a href="catalogue.html" class="b-nav-item ">
+                <div class="b-nav-circle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+                </div>
+                <span class="b-nav-label">Catalogue</span>
+            </a>
+            <a href="commander.html" class="b-nav-center ">
+                <div class="b-nav-center-circle">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                </div>
+                <span class="b-nav-center-label">Commander</span>
+            </a>
+            <a href="rendez-vous.html" class="b-nav-item ">
+                <div class="b-nav-circle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                </div>
+                <span class="b-nav-label">RDV</span>
+            </a>
+            <a href="contact.html" class="b-nav-item active">
+                <div class="b-nav-circle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015.12 12.82a19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                </div>
+                <span class="b-nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+
+
+    <!-- SCRIPTS -->
+    <script>
+        // Bottom Nav Init
+        function initBottomNav() {
+            const ind = document.getElementById('nav-indicator');
+            // Contact est index 4 (0, 1, 2, 3, 4) => 4 * 20 = 80%;
+            ind.style.left = '80%';
+        }
+
+
+        // --- VALIDATION FORMULAIRE CONTACT ---
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Reinitialise errors
+            ['err-name', 'err-subject', 'err-msg'].forEach(id => document.getElementById(id).style.display = 'none');
+            
+            const vName = document.getElementById('contact-name').value.trim();
+            const vEmail = document.getElementById('contact-email').value.trim();
+            const vSubject = document.getElementById('contact-subject').value.trim();
+            const vMsg = document.getElementById('contact-msg').value.trim();
+
+            let isValid = true;
+            if(!vName) { document.getElementById('err-name').style.display = 'block'; isValid = false; }
+            if(!vSubject) { document.getElementById('err-subject').style.display = 'block'; isValid = false; }
+            if(!vMsg) { document.getElementById('err-msg').style.display = 'block'; isValid = false; }
+
+            if(!isValid) return;
+
+            // Generate WhatsApp text
+            let text = `Bonjour, c'est un message via la page Contact !
+            
+De : ${vName}
+Email : ${vEmail || "Non renseigné"}
+Sujet : ${vSubject}
+
+Message :
+${vMsg}`;
+
+            // Submit to WA
+            openWhatsApp(text);
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initBottomNav();
+        });
+    </script>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html">Accueil</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="commander.html">Commander</a>
+        <a href="rendez-vous.html">Rendez-vous</a>
+        <a href="contact.html" class="active">Contact</a>
+    </div>
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if(hamburger && mobileMenu) {
+            hamburger.addEventListener('click', () => {
+                mobileMenu.classList.toggle('open');
+                hamburger.classList.toggle('open');
+                hamburger.textContent = mobileMenu.classList.contains('open') ? '✕' : '☰';
+            });
+            document.addEventListener('click', (e) => {
+                if(!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+                    mobileMenu.classList.remove('open');
+                    hamburger.classList.remove('open');
+                    hamburger.textContent = '☰';
+                }
+            });
+        }
+    </script>
+    <script src="js/whatsapp.js"></script>
+</body>
+</html>

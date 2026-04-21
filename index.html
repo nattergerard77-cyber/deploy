@@ -1,0 +1,1744 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" type="image/png" href="logo_twins_hair.png">
+    <link rel="apple-touch-icon" href="logo_twins_hair.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Twin's Hair – Perruques Premium Abidjan | Boutique Lace Front</title>
+    <meta name="description" content="Twin's Hair, boutique de perruques premium à Abidjan (Riviera, Yopougon) et Ouagadougou. Perruques lace front, body wave, curly, lisses. Qualité vietnamienne, indienne et cambodgienne. Commande WhatsApp.">
+    <meta name="keywords" content="perruque Abidjan, lace front Côte d'Ivoire, perruque premium Abidjan, Twin's Hair, perruque Yopougon, perruque Riviera, boutique perruque Abidjan, perruque Ouagadougou">
+    <meta name="author" content="Twin's Hair">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://twinshair.ci/">
+    <meta property="og:title" content="Twin's Hair – Perruques Premium Abidjan | Boutique Lace Front">
+    <meta property="og:description" content="Twin's Hair, boutique de perruques premium à Abidjan (Riviera, Yopougon) et Ouagadougou. Perruques lace front, body wave, curly, lisses.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://twinshair.ci/">
+    <meta property="og:image" content="https://twinshair.ci/logo_twins_hair.png">
+    <meta property="og:site_name" content="Twin's Hair">
+    <meta property="og:locale" content="fr_CI">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Twin's Hair – Perruques Premium Abidjan | Boutique Lace Front">
+    <meta name="twitter:description" content="Twin's Hair, boutique de perruques premium à Abidjan et Ouagadougou.">
+    <meta name="twitter:image" content="https://twinshair.ci/logo_twins_hair.png">
+    <meta name="geo.region" content="CI">
+    <meta name="geo.placename" content="Abidjan">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --color-gold: #C9A84C;
+            --color-gold-light: #E2C97E;
+            --color-text: #EDE5D0;
+            --bg-dark: #060606;
+            --bg-darker: #0c0c0c;
+            --whatsapp-green: #25D366;
+            --font-serif: 'Cormorant Garamond', serif;
+            --font-sans: 'Montserrat', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-dark);
+            color: var(--color-text);
+            padding-top: 88px; /* Navbar 60px + Bandeau 28px */
+            overflow-x: hidden;
+            padding-bottom: 80px; /* Espace pour Bottom Nav Mobile */
+        }
+
+        /* ----- 1. NAVBAR ----- */
+        .navbar {
+            position: fixed; top: 0; left: 0; right: 0;
+            height: 60px; background: rgba(6, 6, 6, 0.97);
+            border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 40px; z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+        .navbar-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
+        .brand-icon { width: 36px; height: 36px; background: var(--color-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #000; font-weight: 700; font-family: var(--font-serif); }
+        .brand-text { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 600; }
+        .navbar-nav { display: flex; gap: 30px; list-style: none; height: 100%; }
+        .nav-link { text-decoration: none; color: rgba(255,255,255,0.6); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; font-weight: 500; transition: 0.3s; display: flex; align-items: center; height: 100%; border-bottom: 2px solid transparent; }
+        .nav-link:hover, .nav-link.active { color: var(--color-gold); }
+        .nav-link.active { border-bottom: 2px solid var(--color-gold); }
+        
+        .navbar-actions { display: flex; align-items: center; gap: 15px; }
+        .btn-whatsapp { display: flex; align-items: center; gap: 8px; background: var(--whatsapp-green); color: #fff; text-decoration: none; padding: 8px 16px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; transition: 0.3s; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(37,211,102,0.3); }
+        .hamburger { display: none; background: none; border: none; cursor: pointer; padding: 5px; color: var(--color-gold); font-size: 1.5rem; }
+
+        /* ----- 2. BANDEAU DEFILANT ----- */
+        .bandeau { position: fixed; top: 60px; left: 0; width: 100%; height: 28px; background: var(--color-gold); z-index: 999; overflow: hidden; display: flex; align-items: center; }
+        .bandeau-wrap { overflow: hidden; width: 100%; display: flex; }
+        .bandeau-content { display: flex; white-space: nowrap; will-change: transform; }
+        .bandeau-text { color: #1a0e00; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; padding-right: 60px; flex-shrink: 0; }
+
+        /* ----- 3. HERO ----- */
+        .hero { position: relative; height: calc(100vh - 88px); display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
+        .hero-video { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); min-width: 100%; min-height: 100%; z-index: 0; object-fit: cover; }
+        .hero-overlay { position: absolute; inset: 0; background: rgba(6,6,6,0.7); z-index: 1; }
+        .hero-content { position: relative; z-index: 2; padding: 0 20px; max-width: 1000px; width: 100%; }
+        .hero-eyebrow { color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 5px; display: block; margin-bottom: 20px; font-weight: 600; }
+        .hero-title { font-family: var(--font-serif); font-size: clamp(3rem, 8vw, 6rem); color: var(--color-gold); line-height: 1; margin-bottom: 20px; }
+        .hero-title span { font-style: italic; color: #fff; display: block; }
+        .hero-subtitle { font-weight: 300; font-size: 1.2rem; color: rgba(237,229,208,0.8); margin-bottom: 40px; }
+        
+        .btn-gold { background: linear-gradient(135deg, #E2C97E, #C9A84C); color: #000; padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; display: inline-block; transition: 0.3s; border: none; cursor: pointer; }
+        .btn-outline { background: transparent; color: var(--color-gold); border: 1px solid var(--color-gold); padding: 14px 28px; border-radius: 8px; text-decoration: none; font-weight: 700; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 1px; display: inline-block; transition: 0.3s; }
+        .hero-buttons { display: flex; gap: 20px; justify-content: center; margin-bottom: 40px; }
+        
+        .stats-bar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; max-width: 800px; margin: 0 auto; background: rgba(255,255,255,0.03); border: 1px solid rgba(201,168,76,0.1); border-radius: 16px; padding: 20px; backdrop-filter: blur(10px); }
+        .stat-item { text-align: center; }
+        .stat-val { font-family: var(--font-serif); font-size: 2rem; color: var(--color-gold); font-weight: 600; display: block; }
+        .stat-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 1px; color: rgba(237,229,208,0.5); }
+        
+        .scroll-down { position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); z-index: 2; color: #fff; text-decoration: none; display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: 0.6rem; text-transform: uppercase; letter-spacing: 2px; animation: bounce 2s infinite; }
+        @keyframes bounce { 0%, 20%, 50%, 80%, 100% {transform: translateY(0) translateX(-50%);} 40% {transform: translateY(-10px) translateX(-50%);} 60% {transform: translateY(-5px) translateX(-50%);} }
+
+        /* ----- BLOCKS COMMUNS ----- */
+        .section { padding: 100px 40px; max-width: 1400px; margin: 0 auto; }
+        .sec-head { text-align: center; margin-bottom: 60px; }
+        .sec-label { display: block; color: var(--color-gold); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 3px; margin-bottom: 10px; font-weight: 600; }
+        .sec-title { font-family: var(--font-serif); font-size: 3rem; color: #fff; margin-bottom: 15px; }
+        .sec-line { display: flex; align-items: center; justify-content: center; gap: 15px; }
+        .sec-line::before, .sec-line::after { content: ''; width: 40px; height: 1px; background: rgba(201,168,76,0.4); }
+        .sec-line span { color: var(--color-gold); }
+
+        /* ----- NOUVELLES SECTIONS (Univers, Services, Pourquoi, CTA) ----- */
+        .univers-container { display:flex; align-items:center; gap:50px; }
+        .univers-text { flex:1; }
+        .univers-text p { color:rgba(237,229,208,0.8); line-height:1.7; font-size:1.05rem; margin-bottom: 30px;}
+        .univers-img { flex:1; border-radius:12px; overflow:hidden; border:1px solid rgba(201,168,76,0.3); }
+        .univers-img img { width:100%; display:block; object-fit:cover; }
+        .univers-stats { display:flex; gap:30px; flex-wrap:wrap;}
+        .u-stat { display:flex; flex-direction:column; }
+        .u-val { font-family:var(--font-serif); font-size:2.5rem; color:var(--color-gold); font-weight:600;}
+        .u-label { font-size:0.75rem; text-transform:uppercase; letter-spacing:1px; color:rgba(237,229,208,0.6); }
+
+        .services-grid { display:flex; flex-wrap:wrap; gap:20px; justify-content:center;}
+        .service-card { flex: 1 1 200px; background:var(--bg-darker); border:1px solid rgba(255,255,255,0.05); padding:30px 20px; text-align:center; border-radius:12px; transition:0.3s;}
+        .service-card:hover { border-color:var(--color-gold); transform:translateY(-5px);}
+        .svc-icon { color:var(--color-gold); margin-bottom:15px; font-size:2.5rem;}
+        .svc-title { color:#fff; font-weight:600; margin-bottom:10px; font-size:1rem; }
+        .svc-desc { color:rgba(237,229,208,0.7); font-size:0.85rem; line-height:1.5; }
+
+        .why-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:30px; }
+        .why-card { border-left: 2px solid var(--color-gold); padding-left: 20px;}
+        .why-title { font-family:var(--font-serif); font-size:1.4rem; color:var(--color-gold); margin-bottom:10px;}
+        .why-desc { color:rgba(237,229,208,0.7); line-height:1.6; font-size:0.95rem;}
+
+        .testi-carousel { position:relative; max-width:800px; margin:0 auto; overflow:hidden; padding-bottom:40px; }
+        .testi-track { display:flex; transition:transform 0.5s ease; }
+        .testi-slide { min-width:100%; text-align:center; padding: 0 20px;}
+        .testi-nav { display:flex; justify-content:center; gap:8px; position:absolute; bottom:0; width:100%;}
+        .t-dot { width:10px; height:10px; border-radius:50%; background:rgba(255,255,255,0.2); cursor:pointer; }
+        .t-dot.active { background:var(--color-gold); transform:scale(1.2); }
+        .testi-arrow { position:absolute; top:40%; transform:translateY(-50%); background:none; border:none; color:var(--color-gold); font-size:2rem; cursor:pointer; z-index:10; }
+        .t-prev { left:0; } .t-next { right:0; }
+        
+        .testi-form { max-width:600px; margin:60px auto 0; background:var(--bg-darker); border:1px solid rgba(201,168,76,0.2); padding:30px; border-radius:12px;}
+        .rating-stars { color:var(--color-gold); font-size:1.5rem; cursor:pointer; margin-bottom:15px; display:inline-block;}
+        .rating-stars span { transition:0.2s;}
+
+        .cta-finale { position:relative; padding:100px 20px; text-align:center; margin:60px auto 0; background:linear-gradient(rgba(6,6,6,0.8), rgba(6,6,6,0.95)), url('images/placeholder.svg') center/cover; border-top:1px solid rgba(201,168,76,0.2); }
+        .cta-title { font-family:var(--font-serif); font-size:3.5rem; color:var(--color-gold); margin-bottom:15px; }
+        .cta-sub { font-size:1.1rem; color:rgba(237,229,208,0.8); margin-bottom:40px;}
+
+        @media(max-width:900px) {
+            .univers-container { flex-direction:column; }
+            .why-grid { grid-template-columns:1fr; }
+        }
+        @media(max-width:768px) {
+            .testi-arrow { display:none;}
+            .cta-title { font-size: 2.5rem; }
+        }
+
+        /* ----- 4. MODÈLES VEDETTES ----- */
+        .grid-featured { display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; }
+        .product-card { background: var(--bg-darker); border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); transition: 0.3s; }
+        .product-card:hover { border-color: var(--color-gold); transform: translateY(-5px); }
+        .prod-img { width: 100%; aspect-ratio: 2/3; position: relative; overflow: hidden; }
+        .prod-img img { width: 100%; height: 100%; object-fit: cover; transition: 0.5s; }
+        .product-card:hover .prod-img img { transform: scale(1.05); }
+        .prod-badge { position: absolute; top: 10px; left: 10px; background: var(--color-gold); color: #000; font-size: 0.6rem; padding: 4px 8px; border-radius: 4px; font-weight: 700; text-transform: uppercase; z-index: 2; }
+        .prod-info { padding: 20px; text-align: center; }
+        .prod-name { font-family: var(--font-serif); font-size: 1.4rem; color: #fff; margin-bottom: 10px; }
+        .prod-price { color: var(--color-gold); font-weight: 600; margin-bottom: 15px; }
+        .btn-full { width: 100%; display: block; text-align: center; }
+
+        /* ----- 5. VIDÉOS CRÉATIONS ----- */
+        .video-block { display: flex; align-items: center; gap: 50px; margin-bottom: 80px; }
+        .video-block.reverse { flex-direction: row-reverse; }
+        .vid-wrap { flex: 1; border-radius: 16px; overflow: hidden; border: 1px solid rgba(201,168,76,0.2); position: relative; aspect-ratio: 9/16; max-height: 600px; display: flex; justify-content: center; }
+        .vid-wrap video { width: 100%; height: 100%; object-fit: cover; }
+        .vid-text { flex: 1; padding: 0 20px; }
+        .vid-text h3 { font-family: var(--font-serif); font-size: 2.5rem; color: var(--color-gold); margin-bottom: 20px; }
+        .vid-text p { color: rgba(237,229,208,0.7); line-height: 1.8; margin-bottom: 30px; font-weight: 300; }
+
+        /* ----- 6. TÉMOIGNAGES ----- */
+        .grid-testimonies { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .testi-card { background: var(--bg-darker); padding: 40px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.05); }
+        .testi-stars { color: var(--color-gold); margin-bottom: 20px; font-size: 1.2rem; }
+        .testi-text { font-style: italic; color: rgba(237,229,208,0.8); line-height: 1.7; margin-bottom: 25px; }
+        .testi-user { display: flex; align-items: center; gap: 15px; }
+        .testi-avatar { width: 50px; height: 50px; background: var(--color-gold); color: #000; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-weight: 700; font-size: 1.1rem; }
+        .testi-name { font-weight: 600; color: #fff; }
+
+        #testi-wrap { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+
+
+        /* ----- 7. ACTUALITES ----- */
+        .grid-news { display: grid !important; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .news-featured { grid-column: 1 / -1; display: flex; background: var(--bg-darker); border-radius: 16px; overflow: hidden; margin-bottom: 40px; border: 1px solid rgba(201,168,76,0.1); }
+        .news-img { flex: 1; overflow: hidden; }
+        .news-img img { width: 100%; height: 100%; object-fit: cover; }
+        .news-content { flex: 1; padding: 50px; display: flex; flex-direction: column; justify-content: center; }
+        .news-card { background: var(--bg-darker); border-radius: 16px; overflow: hidden; padding: 25px; border: 1px solid rgba(255,255,255,0.05); }
+
+        /* ----- 8. LIVRAISON ----- */
+        .delivery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .delivery-card { background: var(--bg-darker); border-radius: 16px; padding: 30px 20px; text-align: center; border: 1px solid rgba(201,168,76,0.1); transition: 0.3s; }
+        .delivery-card:hover { border-color: var(--color-gold); transform: translateY(-5px); }
+        .del-icon { font-size: 2.5rem; margin-bottom: 15px; }
+        .del-title { font-weight: 600; color: #fff; margin-bottom: 10px; font-size: 1.1rem; }
+        .del-text { font-size: 0.8rem; color: rgba(237,229,208,0.6); line-height: 1.5; }
+
+        /* ----- 9. GALERIE ----- */
+        .grid-gallery { display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 250px; gap: 15px; }
+        .gal-item { border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,0.05); position: relative; }
+        .gal-item img { width: 100%; height: 100%; object-fit: cover; transition: 0.4s; }
+        .gal-item:hover img { transform: scale(1.05); }
+        .gal-placeholder { background: rgba(201,168,76,0.05); border: 1px dashed rgba(201,168,76,0.3); display: flex; align-items: center; justify-content: center; }
+        .gal-placeholder span { color: var(--color-gold); font-family: var(--font-serif); font-size: 1.5rem; opacity: 0.5; }
+
+        /* ----- 10. BOUTIQUES ----- */
+        .grid-boutiques { display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .boutique-card { background: var(--bg-darker); border-radius: 16px; border: 1px solid rgba(201,168,76,0.15); overflow: hidden; text-align: center; padding: 40px 20px; }
+        .btq-flag { font-size: 2.5rem; margin-bottom: 15px; }
+        .btq-name { font-family: var(--font-serif); font-size: 1.8rem; color: var(--color-gold); margin-bottom: 10px; }
+        .btq-tel { color: #fff; font-weight: 600; margin-bottom: 25px; display: block; text-decoration: none; }
+
+        /* ----- 11. FOOTER ----- */
+        .footer { background: #000; border-top: 1px solid rgba(201,168,76,0.2); padding: 80px 40px 40px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; max-width: 1400px; margin: 0 auto; margin-bottom: 60px; }
+        .footer-col h4 { color: var(--color-gold); text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; margin-bottom: 25px; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 15px; }
+        .footer-links a { color: rgba(237,229,208,0.6); text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+        .footer-links a:hover { color: var(--color-gold); }
+        .footer-copy { text-align: center; color: rgba(237,229,208,0.3); font-size: 0.8rem; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.05); }
+
+        /* ----- 12. BOTTOM NAV (Mobile) ----- */
+        .bottom-nav { display: none; position: fixed; bottom: 0; left: 0; width: 100%; background: rgba(6,6,6,0.98); border-top: 1px solid rgba(201,168,76,0.12); z-index: 1000; backdrop-filter: blur(10px); padding: 10px 8px 18px; }
+        .b-nav-container { display: flex; justify-content: space-around; align-items: flex-end; position: relative; }
+        .b-nav-item { display: flex; flex-direction: column; align-items: center; gap: 5px; flex: 1; text-decoration: none; cursor: pointer; background: none; border: none; padding: 0; }
+        .b-nav-circle { width: 46px; height: 46px; border-radius: 50%; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; transition: all 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+        .b-nav-item.active .b-nav-circle { background: linear-gradient(135deg, #E2C97E, #C9A84C); border: none; box-shadow: 0 4px 16px rgba(201,168,76,0.35); transform: translateY(-3px); }
+        .b-nav-item svg { color: rgba(255,255,255,0.35); transition: 0.3s; }
+        .b-nav-item.active svg { color: #000; }
+        .b-nav-label { font-size: 7px; text-transform: uppercase; letter-spacing: 0.8px; color: rgba(255,255,255,0.3); font-weight: 600; transition: 0.3s; }
+        .b-nav-item.active .b-nav-label { color: #C9A84C; }
+        /* Commander — surélevé */
+        .b-nav-center { display: flex; flex-direction: column; align-items: center; gap: 5px; flex: 1; text-decoration: none; cursor: pointer; }
+        .b-nav-center-circle { width: 54px; height: 54px; border-radius: 50%; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; margin-top: -16px; transition: all 0.3s cubic-bezier(0.34,1.56,0.64,1); }
+        .b-nav-center.active .b-nav-center-circle { background: linear-gradient(135deg, #E2C97E, #C9A84C); border: none; box-shadow: 0 6px 20px rgba(201,168,76,0.45); transform: translateY(-4px); }
+        .b-nav-center svg { color: rgba(255,255,255,0.35); transition: 0.3s; }
+        .b-nav-center.active svg { color: #000; }
+        .b-nav-center-label { font-size: 7px; text-transform: uppercase; letter-spacing: 0.8px; color: rgba(255,255,255,0.3); font-weight: 600; transition: 0.3s; }
+        .b-nav-center.active .b-nav-center-label { color: #C9A84C; }
+
+        /* ----- 13. WIDGET CHAT ----- */
+        .chat-widget {
+            position: fixed;
+            bottom: 84px;
+            right: 16px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #E2C97E, #C9A84C);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 9998;
+            box-shadow: 0 4px 20px rgba(201,168,76,0.4);
+            transition: 0.3s;
+        }
+        .chat-widget:hover { transform: scale(1.05); }
+
+        /* ----- 14. NOTIFICATIONS — Desktop ----- */
+        .notif-popup {
+            display: none;
+            position: fixed;
+            bottom: 24px;
+            left: 20px;
+            right: auto;
+            max-width: 320px;
+            background: rgba(10,10,10,0.95);
+            border: 1px solid rgba(201,168,76,0.25);
+            border-radius: 12px;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            z-index: 9990;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+            animation: notifSlideIn 0.4s ease;
+            font-size: 0.82rem;
+            color: rgba(237,229,208,0.9);
+            font-family: 'Montserrat', sans-serif;
+            pointer-events: none;
+            transform: translateY(150%);
+            transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .notif-popup.show { transform: translateY(0); }
+
+        @keyframes notifSlideIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 992px) {
+            .navbar-nav { display: none; }
+            .hamburger { display: block; }
+            .grid-featured, .grid-testimonies, .grid-news, .delivery-grid, .grid-boutiques { grid-template-columns: repeat(2, 1fr); }
+            .hero-buttons { flex-direction: column; }
+            .stats-bar { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+            .video-block, .video-block.reverse { flex-direction: column; gap: 20px; }
+            .footer-grid { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+        }
+
+        @media (max-width: 768px) {
+            body { padding-bottom: 70px; padding-top: 88px; }
+            .bottom-nav { display: block; }
+            .navbar { padding: 0 16px; height: 56px; }
+            .btn-whatsapp span { display: none; }
+            .btn-whatsapp { padding: 8px; border-radius: 50%; }
+        
+            /* BANDEAU */
+            .bandeau { height: 24px; top: 56px; }
+            .bandeau-text { font-size: 0.65rem; }
+        
+            /* HERO */
+            .hero { height: calc(100vh - 80px); min-height: 500px; }
+            .hero-title { font-size: clamp(2rem, 10vw, 3.5rem); margin-bottom: 12px; }
+            .hero-eyebrow { font-size: 0.65rem; letter-spacing: 3px; margin-bottom: 12px; }
+            .hero-subtitle { font-size: 0.9rem; margin-bottom: 24px; padding: 0 10px; }
+            .hero-buttons { flex-direction: column; gap: 12px; align-items: center; }
+            .hero-buttons .btn-gold,
+            .hero-buttons .btn-outline { width: 100%; max-width: 300px; text-align: center; padding: 14px 20px; }
+            .stats-bar { grid-template-columns: repeat(2, 1fr); gap: 12px; padding: 14px; margin: 0 10px; }
+            .stat-val { font-size: 1.5rem; }
+            .stat-label { font-size: 0.6rem; }
+        
+            /* SECTIONS */
+            .section { padding: 50px 16px; }
+        
+            /* UNIVERS */
+            .univers-container { flex-direction: column; gap: 24px; }
+            .univers-img { width: 100%; border-radius: 10px; }
+            .univers-img img { height: 220px; object-fit: cover; width: 100%; }
+            .univers-stats { gap: 20px; flex-wrap: wrap; }
+            .u-val { font-size: 2rem; }
+            .sec-title { font-size: 2rem; }
+        
+            /* SERVICES */
+            .services-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+            .service-card { padding: 20px 14px; }
+            .svc-icon svg { width: 26px; height: 26px; }
+            .svc-title { font-size: 0.85rem; }
+            .svc-desc { font-size: 0.75rem; }
+        
+            /* POURQUOI */
+            .why-grid { grid-template-columns: 1fr; gap: 20px; }
+            .why-card { padding-left: 16px; }
+        
+            /* MODELES VEDETTES */
+            .grid-featured { display: grid !important; grid-template-columns: repeat(2, 1fr) !important; gap: 12px !important; overflow-x: unset !important; padding-bottom: 0 !important; }
+            .product-card { flex: none !important; width: 100% !important; scroll-snap-align: unset !important; }
+            .prod-name { font-size: 1rem; }
+            .prod-price { font-size: 0.9rem; }
+        
+            /* VIDEO STRIPS */
+            .vid-strip { height: 240px; }
+            .vid-strip-title { font-size: 1.6rem; }
+            .vid-strip-desc { display: none; }
+            .vid-strip-content { left: 16px; max-width: 55vw; }
+            .vid-strip-content.reverse { right: 16px; left: auto; max-width: 55vw; }
+            .vid-strip-label { font-size: 8px; padding: 3px 8px; }
+            .vid-strip-btn { font-size: 9px; }
+        
+            /* TESTIMONIALS */
+            .testi-arrow { display: none; }
+            .testi-form { padding: 20px 16px; }
+            .testi-text { font-size: 0.9rem; }
+        
+            /* LIVRAISON */
+            .delivery-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+            .delivery-card { padding: 20px 12px; }
+            .del-icon svg { width: 26px; height: 26px; }
+            .del-title { font-size: 0.9rem; }
+            .del-text { font-size: 0.75rem; }
+        
+            /* GALERIE ESPACES */
+            .grid-gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 150px; gap: 8px; }
+            .gal-placeholder span { font-size: 1rem; }
+        
+            /* BOUTIQUES */
+            #boutiques-grid { grid-template-columns: 1fr !important; gap: 16px !important; }
+        
+            /* CTA */
+            .cta-title { font-size: 2rem; }
+            .cta-sub { font-size: 0.9rem; padding: 0 10px; }
+        
+            /* FOOTER */
+            .footer { padding: 40px 16px 20px; }
+            .footer-grid { grid-template-columns: 1fr; gap: 24px; }
+        
+            /* CHAT */
+            .chat-widget { bottom: calc(72px + env(safe-area-inset-bottom, 0px) + 10px) !important; right: 12px !important; width: 46px !important; height: 46px !important; }
+        
+            /* NOTIFICATIONS */
+            .notif-popup { bottom: calc(72px + env(safe-area-inset-bottom, 0px) + 8px); left: 8px; right: 8px; max-width: 100%; font-size: 0.75rem; padding: 9px 12px; border-radius: 10px; }
+        }
+        
+        /* Petits Android (320px - 360px) */
+        @media (max-width: 390px) {
+            .hero-title { font-size: 1.8rem; }
+            .sec-title { font-size: 1.5rem; }
+            .services-grid { grid-template-columns: 1fr; }
+            .delivery-grid { grid-template-columns: 1fr; }
+            .grid-featured { grid-template-columns: 1fr !important; }
+            .vid-strip { height: 200px; }
+            .vid-strip-title { font-size: 1.3rem; }
+            .stats-bar { grid-template-columns: repeat(2, 1fr); }
+            .hero-subtitle { font-size: 0.8rem; }
+            .univers-stats { flex-direction: column; gap: 12px; }
+            .section { padding: 40px 12px; }
+            .vid-strip-content { max-width: 60vw; }
+            .vid-strip-content.reverse { max-width: 60vw; }
+        }
+        
+        /* Très petits écrans (moins de 320px) */
+        @media (max-width: 320px) {
+            .hero-title { font-size: 1.5rem; }
+            .sec-title { font-size: 1.3rem; }
+            .stats-bar { grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px; }
+            .stat-val { font-size: 1.2rem; }
+            .section { padding: 30px 10px; }
+            .vid-strip { height: 180px; }
+            .vid-strip-title { font-size: 1.2rem; }
+            .service-card { padding: 14px 10px; }
+        }
+
+        .vid-strip {
+            position: relative;
+            width: 100%;
+            height: 420px;
+            overflow: hidden;
+            margin: 0;
+            z-index: 0;
+        }
+        .vid-strip video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            min-width: 100%;
+            min-height: 100%;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+        .vid-strip-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, rgba(6,6,6,0.88) 0%, rgba(6,6,6,0.5) 55%, rgba(6,6,6,0.15) 100%);
+            z-index: 1;
+        }
+        .vid-strip-overlay.reverse {
+            background: linear-gradient(to left, rgba(6,6,6,0.88) 0%, rgba(6,6,6,0.5) 55%, rgba(6,6,6,0.15) 100%);
+        }
+        .vid-strip-content {
+            position: absolute;
+            z-index: 2;
+            top: 50%;
+            transform: translateY(-50%);
+            left: 80px;
+            max-width: 420px;
+        }
+        .vid-strip-content.reverse {
+            left: auto;
+            right: 80px;
+            text-align: right;
+            max-width: 420px;
+        }
+        .vid-strip-label {
+            display: inline-block;
+            background: #C9A84C;
+            color: #000;
+            font-size: 9px;
+            font-weight: 700;
+            padding: 4px 12px;
+            border-radius: 3px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+        .vid-strip-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 3.5rem;
+            color: #fff;
+            line-height: 1;
+            margin-bottom: 16px;
+            text-shadow: 0 2px 20px rgba(0,0,0,0.5);
+        }
+        .vid-strip-desc {
+            font-size: 0.9rem;
+            color: rgba(237,229,208,0.75);
+            line-height: 1.7;
+            margin-bottom: 24px;
+        }
+        .vid-strip-btn {
+            display: inline-block;
+            font-size: 10px;
+            color: #C9A84C;
+            text-decoration: none;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-bottom: 1px solid rgba(201,168,76,0.5);
+            padding-bottom: 3px;
+            transition: 0.3s;
+        }
+        .vid-strip-btn:hover {
+            color: #E2C97E;
+            border-color: #E2C97E;
+        }
+
+
+        .mobile-menu { display: none; position: fixed; top: 56px; left: 0; right: 0; background: rgba(6,6,6,0.98); border-bottom: 1px solid rgba(201,168,76,0.15); z-index: 999; padding: 20px; backdrop-filter: blur(10px); flex-direction: column; gap: 4px; }
+        .mobile-menu.open { display: flex; }
+        .mobile-menu a { color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; font-weight: 500; padding: 14px 16px; border-radius: 8px; transition: 0.3s; border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: space-between; }
+        .mobile-menu a:last-child { border-bottom: none; }
+        .mobile-menu a:hover, .mobile-menu a.active { color: #C9A84C; background: rgba(201,168,76,0.06); }
+        .mobile-menu a::after { content: '›'; font-size: 1.2rem; color: rgba(201,168,76,0.4); }
+        .hamburger.open { color: #C9A84C; }
+
+        /* ANIMATIONS */
+        @keyframes cascadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-cascade {
+            opacity: 0;
+            animation: cascadeUp 0.8s ease forwards;
+            animation-delay: var(--delay, 0s);
+        }
+
+        @keyframes chatSlideIn {
+            from { opacity: 0; transform: translateY(20px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        @keyframes chatSlideUp {
+            from { opacity: 0; transform: translateY(100%); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* NOTIFICATION — Tous les mobiles et tablettes */
+        @media (max-width: 1024px) {
+            .notif-popup {
+                bottom: calc(var(--bottom-nav-height, 72px) + 8px);
+                left: 8px;
+                right: 8px;
+                max-width: 100%;
+                font-size: 0.78rem;
+                padding: 10px 12px;
+                border-radius: 10px;
+            }
+            .chat-widget {
+                bottom: calc(var(--bottom-nav-height, 72px) + 10px) !important;
+                right: 12px !important;
+                z-index: 9998 !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .notif-popup {
+                bottom: calc(70px + env(safe-area-inset-bottom, 0px) + 6px);
+                left: 6px;
+                right: 6px;
+                font-size: 0.72rem;
+                padding: 8px 10px;
+                border-radius: 8px;
+                gap: 8px;
+            }
+            .chat-widget {
+                bottom: calc(70px + env(safe-area-inset-bottom, 0px) + 8px) !important;
+                right: 10px !important;
+                width: 44px !important;
+                height: 44px !important;
+            }
+        }
+
+        @media (max-width: 360px) {
+            .notif-popup {
+                bottom: calc(68px + env(safe-area-inset-bottom, 0px) + 6px);
+                left: 4px;
+                right: 4px;
+                font-size: 0.68rem;
+                padding: 7px 10px;
+                gap: 7px;
+            }
+            .chat-widget {
+                bottom: calc(68px + env(safe-area-inset-bottom, 0px) + 8px) !important;
+                right: 8px !important;
+                width: 42px !important;
+                height: 42px !important;
+            }
+        }
+
+        @media (max-width: 320px) {
+            .notif-popup {
+                bottom: calc(66px + env(safe-area-inset-bottom, 0px) + 4px);
+                left: 4px;
+                right: 4px;
+                font-size: 0.65rem;
+                padding: 6px 8px;
+                gap: 6px;
+            }
+            .chat-widget {
+                bottom: calc(66px + env(safe-area-inset-bottom, 0px) + 6px) !important;
+                right: 8px !important;
+                width: 40px !important;
+                height: 40px !important;
+            }
+        }
+        html {
+            -webkit-text-size-adjust: 100%;
+            -moz-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+            touch-action: manipulation;
+        }
+        * {
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. NAVBAR -->
+    <nav class="navbar">
+        <a href="index.html" class="navbar-brand">
+            <img src="logo_twins_hair.png" alt="Twin's Hair" style="height:40px;width:auto;object-fit:contain;" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <div class="brand-icon" style="display:none;">TH</div>
+        </a>
+        <ul class="navbar-nav">
+            <li class="nav-item"><a href="index.html" class="nav-link active">Accueil</a></li>
+            <li class="nav-item"><a href="catalogue.html" class="nav-link">Catalogue</a></li>
+            <li class="nav-item"><a href="commander.html" class="nav-link">Commander</a></li>
+            <li class="nav-item"><a href="rendez-vous.html" class="nav-link">Rendez-vous</a></li>
+            <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="navbar-actions">
+            <a href="https://wa.me/2250777954472" class="btn-whatsapp" target="_blank" rel="noopener">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm5.472 12.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                <span>Contact Direct</span>
+            </a>
+            <button class="hamburger">☰</button>
+        </div>
+    </nav>
+
+    <!-- 3. HERO -->
+    <header class="hero">
+        <video class="hero-video" id="hero-video" autoplay muted loop playsinline>
+            <source src="https://wvpsiozxqytnaiuvflpc.supabase.co/storage/v1/object/public/videos/video_1775089489074_rlpfi7.mp4" type="video/mp4">
+        </video>
+        <img id="hero-fallback" src="images/boutiques/riviera/riviera_2.jpg" alt="Twin's Hair" style="display:none;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);min-width:100%;min-height:100%;object-fit:cover;z-index:0;" onerror="this.style.display='none'">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-eyebrow">Boutique Premium · Abidjan & Ouagadougou</span>
+            <h1 class="hero-title">L'Élégance <span>Commence Ici</span></h1>
+            <p class="hero-subtitle">Boutique de perruques & Salon de coiffure premium. Qualité vietnamienne, indienne et cambodgienne.</p>
+            
+            <div class="hero-buttons">
+                <a href="commander.html" class="btn-gold">Commander maintenant</a>
+                <a href="catalogue.html" class="btn-outline">Voir le catalogue</a>
+            </div>
+            
+            <div class="stats-bar">
+                <div class="stat-item"><span class="stat-val">157k+</span><span class="stat-label">Clientes</span></div>
+                <div class="stat-item"><span class="stat-val">48</span><span class="stat-label">Modèles</span></div>
+                <div class="stat-item"><span class="stat-val">3</span><span class="stat-label">Boutiques</span></div>
+                <div class="stat-item"><span class="stat-val">5★</span><span class="stat-label">Avis</span></div>
+            </div>
+        </div>
+        
+        <div class="scroll-down">
+            Découvrir
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+        </div>
+    </header>
+
+    <div class="bandeau">
+        <div class="bandeau-wrap">
+            <div class="bandeau-content" id="bandeau-track">
+                <span class="bandeau-text" id="bandeau-content">TWIN'S HAIR ✦</span>
+                <span class="bandeau-text" id="bandeau-content-2">TWIN'S HAIR ✦</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SECTION : Notre Univers -->
+    <section class="section pt-0" style="padding-top:100px;">
+        <div class="univers-container">
+            <div class="univers-text">
+                <span class="sec-label">Depuis 2019</span>
+                <h2 class="sec-title" style="margin-bottom:20px; text-align:left;">Notre Univers</h2>
+                <div class="sec-line" style="justify-content:flex-start; margin-bottom:30px;"><span>✦</span></div>
+                <p>Twin's Hair est née d'une passion pour la beauté authentique. Spécialisées dans la vente de perruques premium de tout type, nous accompagnons chaque femme vers la version la plus rayonnante d'elle-même. De l'Abidjan à Ouagadougou, en passant par Paris et le monde entier, notre mission reste la même : sublimer votre beauté naturelle.</p>
+                <div class="univers-stats">
+                    <div class="u-stat"><span class="u-val" data-target="157000+">0</span><span class="u-label">Femmes sublimées</span></div>
+                    <div class="u-stat"><span class="u-val" data-target="3">0</span><span class="u-label">Boutiques</span></div>
+                    <div class="u-stat"><span class="u-val" data-target="48+">0</span><span class="u-label">Modèles exclusifs</span></div>
+                </div>
+            </div>
+            <div class="univers-img">
+                <img src="images/boutiques/riviera/riviera_2.jpg" alt="Notre Boutique Riviera" onerror="this.src='images/placeholder.svg'">
+            </div>
+        </div>
+    </section>
+
+    <!-- ACTUALITÉS & ÉVÉNEMENTS (SLIDER) -->
+    <section id="news-section" style="display:none;">
+        <div style="text-align:center;padding:50px 20px 36px;">
+            <span style="display:block;color:#C9A84C;font-size:10px;text-transform:uppercase;letter-spacing:4px;margin-bottom:10px;font-weight:600;">Restez Informées</span>
+            <h2 style="font-family:'Cormorant Garamond',serif;font-size:2.5rem;color:#fff;margin-bottom:8px;">Actualités & Événements</h2>
+            <div style="display:flex;align-items:center;justify-content:center;gap:12px;">
+                <span style="width:40px;height:1px;background:rgba(201,168,76,0.3);display:block;"></span>
+                <span style="color:#C9A84C;">✦</span>
+                <span style="width:40px;height:1px;background:rgba(201,168,76,0.3);display:block;"></span>
+            </div>
+        </div>
+        <div style="position:relative;width:100%;overflow:hidden;">
+            <div id="news-slides" style="display:flex;transition:transform 0.6s cubic-bezier(0.25,0.8,0.25,1);"></div>
+            <div onclick="newsPrev()" style="position:absolute;top:50%;left:20px;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(6,6,6,0.7);border:1px solid rgba(201,168,76,0.3);color:#C9A84C;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;font-size:20px;backdrop-filter:blur(4px);transition:0.3s;">‹</div>
+            <div onclick="newsNext()" style="position:absolute;top:50%;right:20px;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;background:rgba(6,6,6,0.7);border:1px solid rgba(201,168,76,0.3);color:#C9A84C;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;font-size:20px;backdrop-filter:blur(4px);transition:0.3s;">›</div>
+            <div id="news-dots" style="position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;gap:8px;z-index:10;"></div>
+        </div>
+        <div id="news-thumbs" style="display:flex;gap:12px;padding:14px 20px;background:rgba(0,0,0,0.6);overflow-x:auto;scrollbar-width:none;"></div>
+    </section>
+
+    <!-- 6. SERVICES (CE QUE NOUS FAISONS) -->
+    <section class="section ce-que-nous-faisons" id="services">
+        <div class="container">
+            <div class="sec-head">
+                <span class="sec-label">NOTRE EXPERTISE</span>
+                <h2 class="sec-title">Ce Que Nous Faisons</h2>
+                <div class="sec-line"><span>✦</span></div>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card animate-cascade" style="--delay:0s">
+                    <div class="svc-icon">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 52 C22 46 18 44 18 38 C18 28 24 20 32 20 C40 20 46 28 46 38 C46 44 42 46 42 52" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                            <path d="M18 32 C12 28 10 20 14 14 C18 8 26 6 32 8 C38 6 46 8 50 14 C54 20 52 28 46 32" stroke="#C9A84C" stroke-width="1.5" fill="rgba(201,168,76,0.08)"/>
+                            <path d="M14 30 C10 34 10 40 14 42" stroke="#C9A84C" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+                            <path d="M13 36 C9 40 9 46 13 48" stroke="#C9A84C" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+                            <path d="M50 30 C54 34 54 40 50 42" stroke="#C9A84C" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+                            <path d="M51 36 C55 40 55 46 51 48" stroke="#C9A84C" stroke-width="1.3" stroke-linecap="round" fill="none"/>
+                            <line x1="32" y1="8" x2="32" y2="18" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M18 32 L14 42 C14 44 16 46 18 46 L46 46 C48 46 50 44 50 42 L46 32" stroke="#C9A84C" stroke-width="1.3" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3 class="svc-title">Pose de Perruque</h3>
+                    <p class="svc-desc">Installation professionnelle par nos expertes. Résultat naturel et indétectable garanti.</p>
+                </div>
+
+                <div class="service-card animate-cascade" style="--delay:0.15s">
+                    <div class="svc-icon">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M20 44 C20 38 16 34 16 26 C16 16 24 10 32 10 C40 10 48 16 48 26 C48 34 44 38 44 44" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" fill="rgba(201,168,76,0.05)"/>
+                            <path d="M20 28 C18 36 18 42 20 48" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round" fill="none" stroke-dasharray="2 2"/>
+                            <path d="M44 28 C46 36 46 42 44 48" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round" fill="none" stroke-dasharray="2 2"/>
+                            <line x1="44" y1="14" x2="56" y2="26" stroke="#E2C97E" stroke-width="1.8" stroke-linecap="round"/>
+                            <circle cx="44" cy="14" r="2.5" fill="none" stroke="#E2C97E" stroke-width="1.5"/>
+                            <path d="M56 26 C54 30 50 32 48 36 C46 40 46 44 44 46" stroke="#E2C97E" stroke-width="1.2" stroke-linecap="round" fill="none" stroke-dasharray="3 2"/>
+                            <path d="M10 48 C10 46 12 44 14 44 L18 44 C20 44 22 46 22 48 C22 50 20 52 18 52 L14 52 C12 52 10 50 10 48Z" stroke="#C9A84C" stroke-width="1.2" fill="none"/>
+                            <line x1="13" y1="47" x2="13" y2="49" stroke="#C9A84C" stroke-width="1"/>
+                            <line x1="16" y1="46" x2="16" y2="50" stroke="#C9A84C" stroke-width="1"/>
+                            <line x1="19" y1="47" x2="19" y2="49" stroke="#C9A84C" stroke-width="1"/>
+                        </svg>
+                    </div>
+                    <h3 class="svc-title">Confection Sur Mesure</h3>
+                    <p class="svc-desc">Nous créons votre perruque idéale selon vos envies, votre budget et la forme de votre visage.</p>
+                </div>
+
+                <div class="service-card animate-cascade" style="--delay:0.3s">
+                    <div class="svc-icon">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 28 L12 52 L52 52 L52 28" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="rgba(201,168,76,0.05)"/>
+                            <path d="M8 20 L8 28 L56 28 L56 20 L8 20Z" stroke="#C9A84C" stroke-width="1.5" fill="rgba(201,168,76,0.08)"/>
+                            <line x1="32" y1="20" x2="32" y2="52" stroke="#E2C97E" stroke-width="1.5"/>
+                            <path d="M28 20 C28 16 32 14 32 14 C32 14 36 16 36 20" stroke="#E2C97E" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+                            <path d="M24 10 C22 6 26 4 30 5 C32 4 36 6 34 10" stroke="#C9A84C" stroke-width="1.2" fill="none"/>
+                            <path d="M40 8 L56 16 L44 18 L40 28 L36 20 L40 8Z" stroke="#C9A84C" stroke-width="1.2" fill="rgba(201,168,76,0.1)"/>
+                            <line x1="44" y1="18" x2="38" y2="22" stroke="#C9A84C" stroke-width="1" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="svc-title">Livraison Mondiale</h3>
+                    <p class="svc-desc">Expédition partout dans le monde via DHL et Colis Relais. Votre perruque livrée à domicile.</p>
+                </div>
+
+                <div class="service-card animate-cascade" style="--delay:0.45s">
+                    <div class="svc-icon">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <ellipse cx="16" cy="20" rx="7" ry="9" stroke="#C9A84C" stroke-width="1.3" fill="rgba(201,168,76,0.05)"/>
+                            <path d="M14 28 C12 32 12 38 14 40" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M18 28 C20 32 20 38 18 40" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+                            <line x1="16" y1="40" x2="16" y2="48" stroke="#C9A84C" stroke-width="1.3"/>
+                            <line x1="10" y1="48" x2="22" y2="48" stroke="#C9A84C" stroke-width="1.3"/>
+                            <ellipse cx="32" cy="16" rx="9" ry="11" stroke="#C9A84C" stroke-width="1.5" fill="rgba(201,168,76,0.08)"/>
+                            <path d="M28 26 C25 31 25 38 28 42" stroke="#C9A84C" stroke-width="1.4" stroke-linecap="round"/>
+                            <path d="M36 26 C39 31 39 38 36 42" stroke="#C9A84C" stroke-width="1.4" stroke-linecap="round"/>
+                            <line x1="32" y1="42" x2="32" y2="52" stroke="#C9A84C" stroke-width="1.5"/>
+                            <line x1="24" y1="52" x2="40" y2="52" stroke="#C9A84C" stroke-width="1.5"/>
+                            <ellipse cx="48" cy="20" rx="7" ry="9" stroke="#C9A84C" stroke-width="1.3" fill="rgba(201,168,76,0.05)"/>
+                            <path d="M46 28 C44 32 44 38 46 40" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M50 28 C52 32 52 38 50 40" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+                            <line x1="48" y1="40" x2="48" y2="48" stroke="#C9A84C" stroke-width="1.3"/>
+                            <line x1="42" y1="48" x2="54" y2="48" stroke="#C9A84C" stroke-width="1.3"/>
+                        </svg>
+                    </div>
+                    <h3 class="svc-title">Gros & Détail</h3>
+                    <p class="svc-desc">Commandes en gros pour revendeurs et particuliers. Prix préférentiels selon les quantités.</p>
+                </div>
+
+                <div class="service-card animate-cascade" style="--delay:0.6s">
+                    <div class="svc-icon">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="28" cy="26" r="16" stroke="#C9A84C" stroke-width="1.5" fill="rgba(201,168,76,0.06)"/>
+                            <path d="M14 22 C12 18 14 14 18 12" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M42 22 C44 18 42 14 38 12" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M20 10 C22 8 26 6 28 8" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+                            <path d="M36 10 C34 8 30 6 28 8" stroke="#C9A84C" stroke-width="1.2" stroke-linecap="round"/>
+                            <line x1="28" y1="42" x2="28" y2="50" stroke="#C9A84C" stroke-width="1.5"/>
+                            <path d="M38 36 L50 36 C52 36 54 38 54 40 L54 50 C54 52 52 54 50 54 L38 54 C36 54 34 52 34 50 L34 40 C34 38 36 36 38 36Z" stroke="#E2C97E" stroke-width="1.5" fill="rgba(226,201,126,0.08)"/>
+                            <circle cx="38" cy="36" r="2" fill="none" stroke="#E2C97E" stroke-width="1.2"/>
+                            <line x1="38" y1="34" x2="38" y2="32" stroke="#E2C97E" stroke-width="1.2" stroke-linecap="round"/>
+                            <text x="44" y="47" font-size="8" fill="#C9A84C" font-family="Montserrat,sans-serif" font-weight="700" text-anchor="middle">FCFA</text>
+                        </svg>
+                    </div>
+                    <h3 class="svc-title">Budget Adapté</h3>
+                    <p class="svc-desc">Des perruques premium pour tous les budgets. Nous trouvons toujours la solution idéale pour vous.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. MODÈLES VEDETTES -->
+    <section class="section" id="featured-section">
+        <div class="sec-head">
+            <span class="sec-label">SÉLECTION Twin's Hair</span>
+            <h2 class="sec-title">Produits Vedettes</h2>
+            <div class="sec-line"><span>✦</span></div>
+        </div>
+        <div class="grid-featured" id="featured-grid">
+            <!-- Dynamic Injection -->
+            <div style="grid-column:1/-1;text-align:center;padding:40px;color:rgba(237,229,208,0.3);">Chargement des modèles...</div>
+        </div>
+        <div style="text-align:center;margin-top:40px;">
+            <a href="catalogue.html" class="btn-outline">Accéder au Catalogue Complet</a>
+        </div>
+    </section>
+
+    <!-- 5. VIDEO STRIPS -->
+    <section id="videos-section">
+        <div id="videos-container"></div>
+    </section>
+
+    <!-- TÉMOIGNAGES -->
+    <section class="section" id="testimonials">
+        <div class="sec-head">
+            <span class="sec-label">TEMOIGNAGES</span>
+            <h2 class="sec-title">Ce que disent nos clientes</h2>
+            <div class="sec-line"><span>✦</span></div>
+        </div>
+        
+        <div id="testi-wrap">
+            <!-- Chargé dynamiquement par Supabase -->
+            <div style="grid-column:1/-1;text-align:center;padding:40px;color:rgba(237,229,208,0.3);">Chargement des avis...</div>
+        </div>
+
+        <div id="avis-form-wrap" style="max-width:600px;margin:40px auto 0;background:rgba(201,168,76,0.04);border:1px solid rgba(201,168,76,0.15);border-radius:12px;padding:28px;">
+            <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:#fff;margin-bottom:6px;text-align:center;">Partagez votre expérience</h3>
+            <p style="font-size:0.78rem;color:rgba(237,229,208,0.5);text-align:center;margin-bottom:20px;">Votre avis sera visible après validation</p>
+            <div style="margin-bottom:14px;">
+                <label style="display:block;font-size:0.75rem;color:rgba(237,229,208,0.7);margin-bottom:6px;font-weight:600;">Votre nom *</label>
+                <input id="av-nom" type="text" placeholder="Ex: Aminata K." style="width:100%;background:#151515;border:1px solid rgba(201,168,76,0.2);border-radius:8px;padding:10px 12px;color:#fff;font-family:'Montserrat',sans-serif;font-size:0.85rem;outline:none;">
+            </div>
+            <div style="margin-bottom:14px;">
+                <label style="display:block;font-size:0.75rem;color:rgba(237,229,208,0.7);margin-bottom:6px;font-weight:600;">Ville / Pays</label>
+                <input id="av-lieu" type="text" placeholder="Ex: Abidjan, Côte d'Ivoire" style="width:100%;background:#151515;border:1px solid rgba(201,168,76,0.2);border-radius:8px;padding:10px 12px;color:#fff;font-family:'Montserrat',sans-serif;font-size:0.85rem;outline:none;">
+            </div>
+            <div style="margin-bottom:14px;">
+                <label style="display:block;font-size:0.75rem;color:rgba(237,229,208,0.7);margin-bottom:6px;font-weight:600;">Note *</label>
+                <div id="av-stars" style="display:flex;gap:6px;font-size:1.6rem;cursor:pointer;color:rgba(201,168,76,0.3);">
+                    <span onclick="setNote(1)">★</span><span onclick="setNote(2)">★</span><span onclick="setNote(3)">★</span><span onclick="setNote(4)">★</span><span onclick="setNote(5)">★</span>
+                </div>
+            </div>
+            <div style="margin-bottom:20px;">
+                <label style="display:block;font-size:0.75rem;color:rgba(237,229,208,0.7);margin-bottom:6px;font-weight:600;">Votre avis *</label>
+                <textarea id="av-texte" rows="3" placeholder="Partagez votre expérience avec Twin's Hair..." style="width:100%;background:#151515;border:1px solid rgba(201,168,76,0.2);border-radius:8px;padding:10px 12px;color:#fff;font-family:'Montserrat',sans-serif;font-size:0.85rem;outline:none;resize:vertical;"></textarea>
+            </div>
+            <button onclick="submitAvis()" style="width:100%;background:linear-gradient(135deg,#E2C97E,#C9A84C);color:#000;border:none;padding:14px;border-radius:8px;font-weight:700;font-size:0.85rem;cursor:pointer;font-family:'Montserrat',sans-serif;letter-spacing:0.5px;text-transform:uppercase;">Envoyer mon avis</button>
+            <div id="av-success" style="display:none;text-align:center;margin-top:16px;padding:12px;background:rgba(82,183,136,0.1);border:1px solid rgba(82,183,136,0.3);border-radius:8px;color:#52B788;font-size:0.82rem;">✓ Avis envoyé ! Il sera visible après validation.</div>
+        </div>
+    </section>
+
+    <!-- 8. LIVRAISON MONDIALE -->
+    <section class="section">
+        <div class="sec-head">
+            <span class="sec-label">PARTOUT DANS LE MONDE</span>
+            <h2 class="sec-title">Livraison Mondiale</h2>
+            <div class="sec-line"><span>✦</span></div>
+        </div>
+        <div class="delivery-grid">
+            <div class="delivery-card">
+                <div class="del-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="17.5" r="2.5"/><circle cx="18.5" cy="17.5" r="2.5"/><path d="M15 6H1v11.5h4M15 6l3 4.5h3.5v7H21"/><path d="M15 6V2H1v4"/></svg>
+                </div>
+                <h3 class="del-title">Local Abidjan</h3>
+                <p class="del-text">Livraison rapide par coursier en quelques heures partout à Abidjan.</p>
+            </div>
+            <div class="delivery-card">
+                <div class="del-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                </div>
+                <h3 class="del-title">Afrique</h3>
+                <p class="del-text">Expédition via transporteurs sécurisés vers les autres pays d'Afrique.</p>
+            </div>
+            <div class="delivery-card">
+                <div class="del-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                </div>
+                <h3 class="del-title">Europe & Monde</h3>
+                <p class="del-text">Livraison expresse via DHL avec suivi en temps réel.</p>
+            </div>
+            <div class="delivery-card">
+                <div class="del-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/></svg>
+                </div>
+                <h3 class="del-title">Emballage Premium</h3>
+                <p class="del-text">Chaque perruque est soigneusement protégée dans son coffret luxe.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. NOS ESPACES -->
+    <section class="section">
+        <div class="sec-head">
+            <span class="sec-label">NOTRE UNIVERS</span>
+            <h2 class="sec-title">Nos Espaces</h2>
+            <div class="sec-line"><span>✦</span></div>
+        </div>
+        <div class="grid-gallery" id="galerie-grid">
+            <!-- Dynamic Injection -->
+        </div>
+    </section>
+
+    <!-- 10. NOS BOUTIQUES -->
+    <section class="section">
+        <div class="sec-head">
+            <span class="sec-label">VENEZ NOUS VOIR</span>
+            <h2 class="sec-title">Nos Boutiques</h2>
+            <div class="sec-line"><span>✦</span></div>
+        </div>
+        <div id="boutiques-grid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1200px;margin:0 auto;">
+
+            <!-- Riviera -->
+            <div style="position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(201,168,76,0.15);background:#0c0c0c;">
+                <img src="images/boutiques/riviera/riviera_1.jpg" alt="Riviera Cocody" style="width:100%;height:220px;object-fit:cover;display:block;filter:brightness(0.65);transition:0.4s;" onerror="this.style.display='none'">
+                <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(6,6,6,0.97) 0%,rgba(6,6,6,0.3) 60%,transparent 100%);pointer-events:none;"></div>
+                <div style="position:absolute;top:14px;left:14px;display:flex;gap:6px;align-items:center;">
+                    <span style="background:rgba(6,6,6,0.7);backdrop-filter:blur(4px);border:1px solid rgba(201,168,76,0.2);color:#C9A84C;font-size:8px;font-weight:700;padding:4px 10px;border-radius:20px;letter-spacing:1px;">🇨🇮 Abidjan</span>
+                    <span style="background:rgba(37,211,102,0.15);border:1px solid rgba(37,211,102,0.3);color:#25D366;font-size:8px;font-weight:700;padding:4px 10px;border-radius:20px;letter-spacing:1px;">● Ouvert</span>
+                </div>
+                <div style="position:absolute;bottom:0;left:0;right:0;padding:24px;">
+                    <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:#fff;margin-bottom:4px;">Riviera Cocody</h3>
+                    <p style="font-size:10px;color:rgba(201,168,76,0.7);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">Lun – Sam · 9h00 – 20h00</p>
+                    <div style="width:30px;height:1px;background:rgba(201,168,76,0.4);margin-bottom:12px;"></div>
+                    <a href="tel:+2250777954472" style="display:block;font-size:0.95rem;color:#C9A84C;font-weight:600;margin-bottom:16px;text-decoration:none;">07 77 95 44 72</a>
+                    <a href="https://wa.me/2250777954472" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:rgba(37,211,102,0.12);color:#25D366;border:1px solid rgba(37,211,102,0.3);padding:10px 16px;border-radius:8px;font-size:11px;font-weight:700;text-decoration:none;letter-spacing:0.5px;text-transform:uppercase;">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm5.472 12.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                        Écrire à Riviera
+                    </a>
+                </div>
+            </div>
+
+            <!-- Yopougon -->
+            <div style="position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(201,168,76,0.15);background:#0c0c0c;">
+                <img src="images/boutiques/yopougon/yopougon_1.jpg" alt="Yopougon" style="width:100%;height:220px;object-fit:cover;display:block;filter:brightness(0.65);transition:0.4s;" onerror="this.style.display='none'">
+                <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(6,6,6,0.97) 0%,rgba(6,6,6,0.3) 60%,transparent 100%);pointer-events:none;"></div>
+                <div style="position:absolute;top:14px;left:14px;display:flex;gap:6px;align-items:center;">
+                    <span style="background:rgba(6,6,6,0.7);backdrop-filter:blur(4px);border:1px solid rgba(201,168,76,0.2);color:#C9A84C;font-size:8px;font-weight:700;padding:4px 10px;border-radius:20px;letter-spacing:1px;">🇨🇮 Abidjan</span>
+                    <span style="background:rgba(37,211,102,0.15);border:1px solid rgba(37,211,102,0.3);color:#25D366;font-size:8px;font-weight:700;padding:4px 10px;border-radius:20px;letter-spacing:1px;">● Ouvert</span>
+                </div>
+                <div style="position:absolute;bottom:0;left:0;right:0;padding:24px;">
+                    <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:#fff;margin-bottom:4px;">Yopougon</h3>
+                    <p style="font-size:10px;color:rgba(201,168,76,0.7);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">Lun – Sam · 9h00 – 19h00</p>
+                    <div style="width:30px;height:1px;background:rgba(201,168,76,0.4);margin-bottom:12px;"></div>
+                    <a href="tel:+2250777764240" style="display:block;font-size:0.95rem;color:#C9A84C;font-weight:600;margin-bottom:16px;text-decoration:none;">07 77 76 42 40</a>
+                    <a href="https://wa.me/2250777764240" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:rgba(37,211,102,0.12);color:#25D366;border:1px solid rgba(37,211,102,0.3);padding:10px 16px;border-radius:8px;font-size:11px;font-weight:700;text-decoration:none;letter-spacing:0.5px;text-transform:uppercase;">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm5.472 12.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                        Écrire à Yopougon
+                    </a>
+                </div>
+            </div>
+
+            <!-- Ouagadougou -->
+            <div style="position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(201,168,76,0.15);background:#0c0c0c;">
+                <img src="images/boutiques/ouagadougou/ouaga_1.jpg" alt="Ouagadougou" style="width:100%;height:220px;object-fit:cover;display:block;filter:brightness(0.65);transition:0.4s;" onerror="this.style.display='none'">
+                <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(6,6,6,0.97) 0%,rgba(6,6,6,0.3) 60%,transparent 100%);pointer-events:none;"></div>
+                <div style="position:absolute;top:14px;left:14px;display:flex;gap:6px;align-items:center;">
+                    <span style="background:rgba(6,6,6,0.7);backdrop-filter:blur(4px);border:1px solid rgba(201,168,76,0.2);color:#C9A84C;font-size:8px;font-weight:700;padding:4px 10px;border-radius:20px;letter-spacing:1px;">🇧🇫 Ouagadougou</span>
+                    <span style="background:rgba(37,211,102,0.15);border:1px solid rgba(37,211,102,0.3);color:#25D366;font-size:8px;font-weight:700;padding:4px 10px;border-radius:20px;letter-spacing:1px;">● Ouvert</span>
+                </div>
+                <div style="position:absolute;bottom:0;left:0;right:0;padding:24px;">
+                    <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:#fff;margin-bottom:4px;">Ouagadougou</h3>
+                    <p style="font-size:10px;color:rgba(201,168,76,0.7);text-transform:uppercase;letter-spacing:1px;margin-bottom:10px;">Lun – Sam · 8h00 – 19h00</p>
+                    <div style="width:30px;height:1px;background:rgba(201,168,76,0.4);margin-bottom:12px;"></div>
+                    <a href="tel:+22644246333" style="display:block;font-size:0.95rem;color:#C9A84C;font-weight:600;margin-bottom:16px;text-decoration:none;">+226 44 24 63 33</a>
+                    <a href="https://wa.me/22644246333" target="_blank" style="display:inline-flex;align-items:center;gap:8px;background:rgba(37,211,102,0.12);color:#25D366;border:1px solid rgba(37,211,102,0.3);padding:10px 16px;border-radius:8px;font-size:11px;font-weight:700;text-decoration:none;letter-spacing:0.5px;text-transform:uppercase;">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.832-1.438A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm5.472 12.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+                        Écrire à Ouaga
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA FINALE -->
+    <section class="cta-finale" style="background:linear-gradient(rgba(6,6,6,0.92),rgba(6,6,6,0.98));">
+        <h2 class="cta-title">Prête à Sublimer Votre Beauté ?</h2>
+        <p class="cta-sub">Commandez dès aujourd'hui et faites-vous livrer à Abidjan</p>
+        <div class="hero-buttons">
+            <a href="commander.html" class="btn-gold">Commander Maintenant</a>
+            <a href="contact.html" class="btn-outline" style="background:transparent; color:#fff; border-color:#fff;">Nous Contacter</a>
+        </div>
+    </section>
+
+    <!-- 11. FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3 class="brand-text" style="color:var(--color-gold);margin-bottom:15px;text-transform:none;">Twin's Hair</h3>
+                <p style="color:rgba(237,229,208,0.6);font-size:0.85rem;line-height:1.6;">Spécialistes des perruques premium. Cheveux vietnamiens, indiens et burkinabés. Sublimer votre beauté naturelle est notre mission.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="catalogue.html">Catalogue</a></li>
+                    <li><a href="commander.html">Commander</a></li>
+                    <li><a href="rendez-vous.html">Prendre RDV</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Nos Boutiques</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Riviera, Abidjan</a></li>
+                    <li><a href="#">Yopougon, Abidjan</a></li>
+                    <li><a href="#">Ouagadougou, BF</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:contact@twinshair.com">contact@twinshair.com</a></li>
+                    <li><a href="tel:+2250777954472">+225 07 77 95 44 72</a></li>
+                    <li>Abidjan, Côte d'Ivoire</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-copy">
+            &copy; 2026 Twin's Hair. Tous droits réservés.
+        </div>
+    </footer>
+
+    <!-- 12. BOTTOM NAV (Mobile) -->
+    <nav class="bottom-nav">
+        <div class="b-nav-container">
+            <a href="index.html" class="b-nav-item active">
+                <div class="b-nav-circle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <span class="b-nav-label">Accueil</span>
+            </a>
+            <a href="catalogue.html" class="b-nav-item ">
+                <div class="b-nav-circle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+                </div>
+                <span class="b-nav-label">Catalogue</span>
+            </a>
+            <a href="commander.html" class="b-nav-center ">
+                <div class="b-nav-center-circle">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+                </div>
+                <span class="b-nav-center-label">Commander</span>
+            </a>
+            <a href="rendez-vous.html" class="b-nav-item ">
+                <div class="b-nav-circle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                </div>
+                <span class="b-nav-label">RDV</span>
+            </a>
+            <a href="contact.html" class="b-nav-item ">
+                <div class="b-nav-circle">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 015.12 12.82a19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                </div>
+                <span class="b-nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+
+    <div id="chat-btn" class="chat-widget">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+    </div>
+
+    <!-- 14. NOTIFICATIONS D'ACTIVITE -->
+    <div class="notif-popup" id="notif-popup">
+        <span class="notif-icon" style="font-size: 1.2rem; display: flex; align-items: center; justify-content: center;">💅</span>
+        <span class="notif-text" id="notif-text">Fatou vient de commander une perruque lisse...</span>
+    </div>
+
+    <script>
+        // ----------------------------------------
+        // SCRIPTS DYNAMIQUES ET LOGIQUE PAGE
+        // ----------------------------------------
+
+        // Helper LS
+        const getLS = (key) => {
+            try { const val = localStorage.getItem(key); return val ? JSON.parse(val) : null; } 
+            catch(e) { return null; }
+        };
+
+        // NOUVEAUX SCRIPTS (Stats + Temoignages)
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(e => {
+                if(e.isIntersecting) {
+                    let target = parseInt(e.target.dataset.target.replace(/\D/g,''));
+                    let count = 0, speed = target / 40;
+                    if(target) {
+                        function update() {
+                            count += speed;
+                            if(count < target) {
+                                e.target.innerText = Math.ceil(count).toLocaleString() + (e.target.dataset.target.includes('+')?'+':'');
+                                requestAnimationFrame(update);
+                            } else { e.target.innerText = e.target.dataset.target; }
+                        }
+                        update();
+                    }
+                    observer.unobserve(e.target);
+                }
+            });
+        });
+        document.querySelectorAll('.u-val').forEach(el => observer.observe(el));
+
+        // Carousel Testi
+        const tSlides = document.querySelectorAll('.testi-slide');
+        let tIdx = 0;
+        const tTrack = document.getElementById('testi-track');
+        const tDotsContainer = document.getElementById('testi-dots');
+        
+        if(tSlides.length > 0 && tTrack && tDotsContainer) {
+            tSlides.forEach((_, i) => {
+                tDotsContainer.innerHTML += `<div class="t-dot ${i===0?'active':''}" data-i="${i}"></div>`;
+            });
+            const updateC = () => {
+                tTrack.style.transform = `translateX(-${tIdx*100}%)`;
+                document.querySelectorAll('.t-dot').forEach((d, i) => d.classList.toggle('active', i===tIdx));
+            };
+            document.querySelectorAll('.t-dot').forEach(d => {
+                d.onclick = () => { tIdx = parseInt(d.dataset.i); updateC(); };
+            });
+            const tNext = document.getElementById('t-next');
+            const tPrev = document.getElementById('t-prev');
+            if(tNext) tNext.onclick = () => { tIdx = (tIdx+1)%tSlides.length; updateC(); };
+            if(tPrev) tPrev.onclick = () => { tIdx = (tIdx-1+tSlides.length)%tSlides.length; updateC(); };
+            setInterval(() => { tIdx = (tIdx+1)%tSlides.length; updateC(); }, 5000);
+        }
+
+        async function loadTestimonials() {
+            const wrap = document.getElementById('testi-wrap');
+            if (!wrap) return;
+            try {
+                const res = await fetch('https://wvpsiozxqytnaiuvflpc.supabase.co/rest/v1/avis?select=*&statut=eq.published&order=created_at.desc&limit=6', {
+                    headers: {
+                        'apikey': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind2cHNpb3p4cXl0bmFpdXZmbHBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODkxMDksImV4cCI6MjA5MDM2NTEwOX0.76BhLKeH5NtIiytsDeXAW-l9WMglTUxleTNqBPvatbU',
+                        'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind2cHNpb3p4cXl0bmFpdXZmbHBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODkxMDksImV4cCI6MjA5MDM2NTEwOX0.76BhLKeH5NtIiytsDeXAW-l9WMglTUxleTNqBPvatbU'
+                    }
+                });
+                if (!res.ok) throw new Error('Erreur');
+                const data = await res.json();
+                if (!data || data.length === 0) {
+                    wrap.innerHTML = '<div style="grid-column:1/-1;text-align:center;padding:40px;color:rgba(237,229,208,0.3);">Aucun avis publié pour le moment.</div>';
+                    return;
+                }
+                wrap.innerHTML = data.map(a => {
+                    const initiales = (a.nom||'?').split(' ').map(w=>w[0]).join('').toUpperCase().substring(0,2);
+                    const stars = '★'.repeat(a.note||5) + '☆'.repeat(5-(a.note||5));
+                    return '<div class="testi-card" style="background:var(--bg-darker);padding:30px;border-radius:16px;border:1px solid rgba(255,255,255,0.05);">'
+                        + '<div class="testi-stars" style="color:#C9A84C;font-size:1rem;margin-bottom:10px;">' + stars + '</div>'
+                        + '<p class="testi-text" style="font-style:italic;color:rgba(237,229,208,0.8);line-height:1.7;margin-bottom:16px;">"' + (a.texte||'') + '"</p>'
+                        + (a.reponse ? '<div style="background:rgba(201,168,76,0.06);border-left:2px solid #C9A84C;padding:10px 14px;margin-bottom:14px;border-radius:0 6px 6px 0;font-size:0.78rem;color:rgba(237,229,208,0.65);font-style:italic;">Twin\'s Hair : ' + a.reponse + '</div>' : '')
+                        + '<div style="display:flex;align-items:center;gap:10px;">'
+                        + '<div style="width:36px;height:36px;border-radius:50%;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.2);display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:700;color:#C9A84C;">' + initiales + '</div>'
+                        + '<div><div style="font-weight:600;font-size:0.85rem;">' + (a.nom||'Cliente') + '</div><div style="font-size:0.7rem;color:rgba(237,229,208,0.45);">' + (a.lieu||'') + '</div></div>'
+                        + '</div></div>';
+                }).join('');
+            } catch(e) {
+                console.error('Erreur témoignages:', e);
+            }
+        }
+
+        let avNote = 5;
+        function setNote(n) {
+            avNote = n;
+            const stars = document.querySelectorAll('#av-stars span');
+            stars.forEach((s,i) => s.style.color = i < n ? '#C9A84C' : 'rgba(201,168,76,0.3)');
+        }
+
+        async function submitAvis() {
+            const nom = document.getElementById('av-nom').value.trim();
+            const lieu = document.getElementById('av-lieu').value.trim();
+            const texte = document.getElementById('av-texte').value.trim();
+            if (!nom || !texte) { alert('Veuillez renseigner votre nom et votre avis.'); return; }
+            try {
+                await fetch('https://wvpsiozxqytnaiuvflpc.supabase.co/rest/v1/avis', {
+                    method: 'POST',
+                    headers: {
+                        'apikey': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind2cHNpb3p4cXl0bmFpdXZmbHBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODkxMDksImV4cCI6MjA5MDM2NTEwOX0.76BhLKeH5NtIiytsDeXAW-l9WMglTUxleTNqBPvatbU',
+                        'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind2cHNpb3p4cXl0bmFpdXZmbHBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODkxMDksImV4cCI6MjA5MDM2NTEwOX0.76BhLKeH5NtIiytsDeXAW-l9WMglTUxleTNqBPvatbU',
+                        'Content-Type': 'application/json',
+                        'Prefer': 'return=minimal'
+                    },
+                    body: JSON.stringify({ nom, lieu, note: avNote, texte, statut: 'pending' })
+                });
+                document.getElementById('av-nom').value = '';
+                document.getElementById('av-lieu').value = '';
+                document.getElementById('av-texte').value = '';
+                setNote(5);
+                document.getElementById('av-success').style.display = 'block';
+                setTimeout(() => document.getElementById('av-success').style.display = 'none', 5000);
+            } catch(e) {
+                alert('Erreur lors de l\'envoi. Réessayez.');
+            }
+        }
+
+        // 4. Charger Modèles Vedettes
+        const SUPABASE_URL = 'https://wvpsiozxqytnaiuvflpc.supabase.co';
+        const SUPABASE_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind2cHNpb3p4cXl0bmFpdXZmbHBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODkxMDksImV4cCI6MjA5MDM2NTEwOX0.76BhLKeH5NtIiytsDeXAW-l9WMglTUxleTNqBPvatbU';
+
+        async function loadProducts() {
+            const grid = document.getElementById('featured-grid');
+            try {
+                const res = await fetch(SUPABASE_URL + '/rest/v1/produits?select=*&order=created_at.desc&limit=4', {
+                    headers: {
+                        'apikey': SUPABASE_KEY,
+                        'Authorization': 'Bearer ' + SUPABASE_KEY
+                    }
+                });
+                if (!res.ok) throw new Error('Erreur');
+                const prods = await res.json();
+                if (prods.length === 0) {
+                    grid.innerHTML = '<p style="text-align:center;grid-column:1/-1;color:rgba(237,229,208,0.4);">Aucun modèle disponible.</p>';
+                    return;
+                }
+                grid.innerHTML = prods.map(p => {
+                    const images = Array.isArray(p.images) && p.images.length > 0 ? p.images : ['images/placeholder.svg'];
+                    const prix = Number(p.prix || 0).toLocaleString('fr-FR');
+                    const nom = p.nom || '';
+                    const cat = p.categorie || 'PREMIUM';
+                    const qty = parseInt(p.quantite) || 0;
+                    const isRupture = qty === 0;
+                    const badgeStyle = isRupture ? 'background:rgba(224,80,80,0.9);color:#fff;' : 'background:#C9A84C;color:#000;';
+                    const badgeText = isRupture ? 'Rupture' : cat;
+                    return '<div class="product-card"><div class="prod-img"><span class="prod-badge" style="' + badgeStyle + '">' + badgeText + '</span><img src="' + images[0] + '" alt="' + nom + '" loading="lazy" onerror="this.src=\'images/placeholder.svg\'"></div><div class="prod-info"><h3 class="prod-name">' + nom + '</h3><p class="prod-price">' + prix + ' FCFA</p><a href="commander.html?id=' + p.id + '" class="btn-gold btn-full">Commander</a></div></div>';
+                }).join('');
+            } catch(e) {
+                console.error('Erreur produits:', e);
+                grid.innerHTML = '<p style="text-align:center;grid-column:1/-1;color:rgba(237,229,208,0.4);">Erreur de chargement.</p>';
+            }
+        }
+
+async function loadBandeau() {
+    try {
+        const res = await fetch(SUPABASE_URL + '/rest/v1/bandeau?select=*&actif=eq.true&order=ordre.asc', {
+            headers: {
+                'apikey': SUPABASE_KEY,
+                'Authorization': 'Bearer ' + SUPABASE_KEY
+            }
+        });
+        const data = await res.json();
+        const texte = data && data.length > 0
+            ? data.map(b => b.texte).join(' ✦ ') + ' ✦ '
+            : 'TWIN\'S HAIR ✦ QUALITÉ PREMIUM ✦ ';
+
+        const el1 = document.getElementById('bandeau-content');
+        const el2 = document.getElementById('bandeau-content-2');
+        if (el1) el1.textContent = texte;
+        if (el2) el2.textContent = texte;
+
+        const track = document.getElementById('bandeau-track');
+        if (!track) return;
+
+        // Configuration de la vitesse (1-5 -> pixels/frame)
+        const vitesseDB = (data && data[0] && data[0].vitesse) || 3;
+        const speedLevels = { 1: 0.3, 2: 0.45, 3: 0.6, 4: 0.85, 5: 1.2 };
+        const speed = speedLevels[vitesseDB] || 0.6;
+
+        const totalWidth = track.scrollWidth / 2;
+        let pos = 0;
+
+        function animate() {
+            pos -= speed;
+            if (pos <= -totalWidth) pos = 0;
+            track.style.transform = 'translateX(' + pos + 'px)';
+            requestAnimationFrame(animate);
+        }
+        requestAnimationFrame(animate);
+
+    } catch(e) {
+        console.error('Erreur bandeau:', e);
+    }
+}
+
+        // 5. Charger Vidéos
+        async function loadVideos() {
+            try {
+                const res = await fetch('https://wvpsiozxqytnaiuvflpc.supabase.co/rest/v1/videos?select=*&active=eq.true&order=ordre.asc', {
+                    headers: {
+                        'apikey': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind2cHNpb3p4cXl0bmFpdXZmbHBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODkxMDksImV4cCI6MjA5MDM2NTEwOX0.76BhLKeH5NtIiytsDeXAW-l9WMglTUxleTNqBPvatbU',
+                        'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind2cHNpb3p4cXl0bmFpdXZmbHBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODkxMDksImV4cCI6MjA5MDM2NTEwOX0.76BhLKeH5NtIiytsDeXAW-l9WMglTUxleTNqBPvatbU'
+                    }
+                });
+                if (!res.ok) throw new Error('Erreur');
+                const vids = await res.json();
+
+                // Charger la vidéo hero
+                const heroVid = vids.find(v => v.titre && v.titre.toLowerCase().includes('hero'));
+                if (heroVid && heroVid.video_url) {
+                    const heroEl = document.getElementById('hero-video');
+                    if (heroEl) {
+                        const currentSrc = heroEl.querySelector('source').src;
+                        if (currentSrc !== heroVid.video_url) {
+                            heroEl.querySelector('source').src = heroVid.video_url;
+                            heroEl.load();
+                            heroEl.play().catch(() => {});
+                        }
+                    }
+                    const fallback = document.getElementById('hero-fallback');
+                    if (fallback) fallback.style.display = 'none';
+                }
+                const container = document.getElementById('videos-container');
+                if (!container) return;
+                if (!vids || vids.length === 0) {
+                    container.style.display = 'none';
+                    return;
+                }
+                container.innerHTML = vids.map((v, i) => {
+                    const isReverse = i % 2 !== 0;
+                    return `
+                    <div class="vid-strip">
+                        <video autoplay muted loop playsinline>
+                            <source src="${v.video_url}" type="video/mp4">
+                        </video>
+                        <div class="vid-strip-overlay${isReverse ? ' reverse' : ''}"></div>
+                        <div class="vid-strip-content${isReverse ? ' reverse' : ''}">
+                            <span class="vid-strip-label">${v.badge || 'NOUVEAUTÉ'}</span>
+                            <h3 class="vid-strip-title">${v.titre || ''}</h3>
+                            <p class="vid-strip-desc">${v.description || ''}</p>
+                            ${v.btn1 ? `<a href="catalogue.html" class="vid-strip-btn">${v.btn1}</a>` : '<a href="catalogue.html" class="vid-strip-btn">Voir la collection</a>'}
+                        </div>
+                    </div>`;
+                }).join('');
+            } catch(e) {
+                console.error('Erreur vidéos:', e);
+            }
+        }
+
+        // 7. Charger Actualités
+let newsCur = 0;
+let newsTotal = 0;
+let newsAuto;
+
+function newsGoSlide(n) {
+    newsCur = n;
+    const slides = document.getElementById('news-slides');
+    if (slides) slides.style.transform = 'translateX(-' + (newsCur * 100) + '%)';
+    document.querySelectorAll('.news-dot').forEach((d,i) => {
+        d.style.width = i === newsCur ? '24px' : '6px';
+        d.style.background = i === newsCur ? '#C9A84C' : 'rgba(255,255,255,0.3)';
+    });
+    document.querySelectorAll('.news-thumb').forEach((t,i) => {
+        t.style.borderColor = i === newsCur ? '#C9A84C' : 'transparent';
+    });
+    clearInterval(newsAuto);
+    newsAuto = setInterval(() => newsGoSlide((newsCur+1) % newsTotal), 5000);
+}
+
+function newsNext() { newsGoSlide((newsCur+1) % newsTotal); }
+function newsPrev() { newsGoSlide((newsCur-1+newsTotal) % newsTotal); }
+
+async function loadPosts() {
+    const sec = document.getElementById('news-section');
+    try {
+        const res = await fetch('https://wvpsiozxqytnaiuvflpc.supabase.co/rest/v1/annonces?select=*&active=eq.true&order=created_at.desc', {
+            headers: {
+                'apikey': 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind2cHNpb3p4cXl0bmFpdXZmbHBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODkxMDksImV4cCI6MjA5MDM2NTEwOX0.76BhLKeH5NtIiytsDeXAW-l9WMglTUxleTNqBPvatbU',
+                'Authorization': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Ind2cHNpb3p4cXl0bmFpdXZmbHBjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzQ3ODkxMDksImV4cCI6MjA5MDM2NTEwOX0.76BhLKeH5NtIiytsDeXAW-l9WMglTUxleTNqBPvatbU'
+            }
+        });
+        if (!res.ok) throw new Error('Erreur');
+        const posts = await res.json();
+
+        if (!posts || posts.length === 0) { sec.style.display = 'none'; return; }
+
+        sec.style.display = 'block';
+        newsTotal = posts.length;
+
+        const badgeColors = {
+            'promo':     { bg:'rgba(201,168,76,0.2)',  color:'#C9A84C', border:'rgba(201,168,76,0.5)' },
+            'evenement': { bg:'rgba(76,168,201,0.2)',  color:'#4CA8C9', border:'rgba(76,168,201,0.5)' },
+            'voeux':     { bg:'rgba(201,76,168,0.2)',  color:'#C94CA8', border:'rgba(201,76,168,0.5)' },
+            'annonce':   { bg:'rgba(76,201,138,0.2)',  color:'#4CC98A', border:'rgba(76,201,138,0.5)' }
+        };
+
+        const slidesEl = document.getElementById('news-slides');
+        const dotsEl = document.getElementById('news-dots');
+        const thumbsEl = document.getElementById('news-thumbs');
+
+        slidesEl.innerHTML = '';
+        dotsEl.innerHTML = '';
+        thumbsEl.innerHTML = '';
+
+        posts.forEach((p, i) => {
+            const c = badgeColors[p.type] || badgeColors['annonce'];
+            const hasImg = p.image_url && p.image_url.length > 10;
+            const dateStr = p.date_debut ? p.date_debut + (p.date_fin ? ' → ' + p.date_fin : '') : '';
+            const loc = p.boutique && p.boutique !== 'Toutes' && p.boutique !== 'ALL' ? '📍 ' + p.boutique : '📍 Toutes boutiques';
+
+            // SLIDE
+            const slide = document.createElement('div');
+            slide.style.cssText = 'flex-shrink:0;width:100%;position:relative;height:520px;overflow:hidden;';
+            slide.innerHTML = (hasImg
+                ? '<img src="' + p.image_url + '" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.45);" onerror="this.style.display=\'none\'">'
+                : '<div style="width:100%;height:100%;background:linear-gradient(135deg,#1a1008,#060606);display:flex;align-items:center;justify-content:center;"><svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="rgba(201,168,76,0.1)" stroke-width="0.8"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg></div>')
+                + '<div style="position:absolute;inset:0;background:linear-gradient(105deg,rgba(6,6,6,0.92) 0%,rgba(6,6,6,0.5) 50%,rgba(6,6,6,0.1) 100%);"></div>'
+                + '<div style="position:absolute;top:50%;left:60px;transform:translateY(-50%);max-width:520px;">'
+                + '<span style="display:inline-block;font-size:9px;font-weight:700;padding:5px 14px;border-radius:20px;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;background:' + c.bg + ';color:' + c.color + ';border:1px solid ' + c.border + ';">' + (p.type||'annonce').toUpperCase() + '</span>'
+                + '<h2 style="font-family:\'Cormorant Garamond\',serif;font-size:3rem;color:#fff;line-height:1.1;margin-bottom:16px;text-shadow:0 2px 20px rgba(0,0,0,0.5);">' + p.titre + '</h2>'
+                + '<p style="font-size:0.92rem;color:rgba(237,229,208,0.8);line-height:1.7;margin-bottom:20px;max-width:400px;">' + p.message + '</p>'
+                + '<div style="display:flex;align-items:center;gap:16px;margin-bottom:24px;">'
+                + (dateStr ? '<span style="font-size:11px;color:rgba(201,168,76,0.7);letter-spacing:1px;">' + dateStr + '</span>' : '')
+                + '<span style="font-size:11px;color:rgba(237,229,208,0.5);">' + loc + '</span>'
+                + '</div>'
+                + '<a href="catalogue.html" style="display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,#E2C97E,#C9A84C);color:#000;padding:13px 26px;border-radius:6px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;text-decoration:none;transition:0.3s;">Découvrir la collection →</a>'
+                + '</div>';
+            slidesEl.appendChild(slide);
+
+            // DOT
+            const dot = document.createElement('div');
+            dot.className = 'news-dot';
+            dot.style.cssText = 'height:6px;border-radius:3px;cursor:pointer;transition:0.3s;width:' + (i===0?'24px':'6px') + ';background:' + (i===0?'#C9A84C':'rgba(255,255,255,0.3)') + ';';
+            dot.onclick = () => newsGoSlide(i);
+            dotsEl.appendChild(dot);
+
+            // THUMB
+            const thumb = document.createElement('div');
+            thumb.className = 'news-thumb';
+            thumb.style.cssText = 'flex-shrink:0;width:120px;height:70px;border-radius:8px;overflow:hidden;cursor:pointer;border:2px solid ' + (i===0?'#C9A84C':'transparent') + ';transition:0.3s;position:relative;background:#111;';
+            thumb.innerHTML = (hasImg
+                ? '<img src="' + p.image_url + '" style="width:100%;height:100%;object-fit:cover;display:block;filter:brightness(0.7);">'
+                : '<div style="width:100%;height:100%;background:linear-gradient(135deg,#1a1008,#0c0c0c);display:flex;align-items:center;justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(201,168,76,0.3)" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/></svg></div>')
+                + '<div style="position:absolute;bottom:0;left:0;right:0;padding:4px 8px;background:rgba(6,6,6,0.85);font-size:9px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:Montserrat,sans-serif;">' + p.titre + '</div>';
+            thumb.onclick = () => newsGoSlide(i);
+            thumbsEl.appendChild(thumb);
+        });
+
+        // Démarrer autoplay
+        newsAuto = setInterval(() => newsGoSlide((newsCur+1) % newsTotal), 5000);
+
+    } catch(e) {
+        console.error('Erreur annonces:', e);
+        sec.style.display = 'none';
+    }
+}
+
+        function loadGallery() {
+            const grid = document.getElementById('galerie-grid');
+            const images = [
+                { src: 'images/boutiques/riviera/riviera_1.jpg', label: 'Riviera Cocody' },
+                { src: 'images/boutiques/riviera/riviera_2.jpg', label: 'Riviera Cocody' },
+                { src: 'images/boutiques/yopougon/yopougon_1.jpg', label: 'Yopougon' },
+                { src: 'images/boutiques/yopougon/yopougon_2.jpeg', label: 'Yopougon' },
+                { src: 'images/boutiques/ouagadougou/ouaga_1.jpg', label: 'Ouaga 2000' },
+                { src: 'images/boutiques/ouagadougou/ouagadougou_2.jpg', label: 'Ouaga 2000' }
+            ];
+            grid.innerHTML = images.map(img => `
+                <div class="gal-item" style="position:relative;overflow:hidden;">
+                    <img src="${img.src}" alt="${img.label}" 
+                        style="width:100%;height:100%;object-fit:cover;transition:0.4s;"
+                        onerror="this.parentElement.innerHTML='<div class=\\'gal-placeholder\\'><span>${img.label} ✦</span></div>'">
+                    <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(transparent,rgba(0,0,0,0.7));padding:12px 14px;">
+                        <span style="color:#C9A84C;font-family:'Cormorant Garamond',serif;font-size:1rem;letter-spacing:1px;">${img.label}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // 12. Bottom Nav Active script
+        function initBottomNav() {
+            const items = document.querySelectorAll('.b-nav-item');
+            const indicator = document.getElementById('nav-indicator');
+            let idx = 0; // Default: Accueil
+            
+            const cur = window.location.pathname.toLowerCase();
+            if(cur.includes('catalogue')) idx = 1;
+            if(cur.includes('commander')) idx = 2;
+            if(cur.includes('rendez-vous')) idx = 3;
+            if(cur.includes('contact')) idx = 4;
+            
+            items.forEach(i => i.classList.remove('active'));
+            if(items[idx]) items[idx].classList.add('active');
+            
+            if(indicator) indicator.style.left = (idx * 20) + '%';
+        }
+
+        // 14. Notifications Popup
+        function getBottomNavHeight() {
+            const nav = document.querySelector('.bottom-nav');
+            if (nav && window.innerWidth <= 1024) {
+                return nav.offsetHeight;
+            }
+            return 0;
+        }
+
+        function fixFloatingElements() {
+            const navHeight = getBottomNavHeight();
+            if (navHeight === 0) return;
+            
+            const offset = navHeight + 10;
+            
+            // Fix notification
+            const notif = document.querySelector('.notif-popup');
+            if (notif) {
+                notif.style.setProperty('bottom', offset + 'px', 'important');
+            }
+            
+            // Fix chat widget
+            const chat = document.querySelector('.chat-widget') || document.getElementById('chat-btn');
+            if (chat && window.innerWidth <= 1024) {
+                chat.style.setProperty('bottom', (offset + 4) + 'px', 'important');
+            }
+        }
+
+const notifMessages = [
+    { icon: '💅', text: '<strong>Awa</strong> vient de prendre rendez-vous pour une pose' },
+    { icon: '🛍️', text: '<strong>Fatou</strong> vient de commander une BB Water 18 pouces' },
+    { icon: '⭐', text: '<strong>Aminata</strong> a laissé un avis 5 étoiles' },
+    { icon: '📦', text: '<strong>Mariam</strong> vient de recevoir sa commande à Ouaga' },
+    { icon: '💛', text: '<strong>Kadiatou</strong> vient de commander une SDD Vietnamienne' },
+    { icon: '🌍', text: '<strong>Rokhaya</strong> vient de passer une commande depuis Dakar' },
+    { icon: '💅', text: '<strong>Tenin</strong> vient de prendre rendez-vous à Yopougon' },
+    { icon: '⭐', text: '<strong>Salimata</strong> a laissé un avis 5 étoiles sur sa perruque' },
+    { icon: '🛍️', text: '<strong>Bintou</strong> vient de commander une Bouncy Closure' },
+    { icon: '📦', text: '<strong>Nadia</strong> vient de recevoir sa commande à Abidjan' }
+];
+
+let notifIndex = 0;
+
+function afficherNotif() {
+    const popup = document.querySelector('.notif-popup');
+    if (!popup) return;
+
+    // Préparer le message
+    const msg = notifMessages[notifIndex % notifMessages.length];
+    notifIndex++;
+
+    const iconEl = popup.querySelector('.notif-icon') || popup.querySelector('span:first-child');
+    const textEl = popup.querySelector('.notif-text') || popup.querySelector('span:last-child');
+    if (iconEl) iconEl.textContent = msg.icon;
+    if (textEl) textEl.innerHTML = msg.text;
+
+    // Repositionner
+    fixFloatingElements();
+
+    // ÉTAPE 1 : Apparition
+    popup.style.display = 'flex';
+    popup.style.opacity = '0';
+    popup.style.transform = 'translateY(20px)';
+    popup.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+
+    requestAnimationFrame(() => {
+        setTimeout(() => {
+            popup.style.opacity = '1';
+            popup.style.transform = 'translateY(0)';
+        }, 50);
+    });
+
+    // ÉTAPE 2 : Rester visible 6 secondes puis disparaître
+    setTimeout(() => {
+        popup.style.opacity = '0';
+        popup.style.transform = 'translateY(20px)';
+
+        // ÉTAPE 3 : Après disparition, cacher et attendre 3 minutes
+        setTimeout(() => {
+            popup.style.display = 'none';
+
+            // ÉTAPE 4 : Après 3 minutes, afficher le prochain message
+            setTimeout(afficherNotif, 180000);
+
+        }, 500);
+
+    }, 6000);
+}
+
+function initNotifs() {
+    const popup = document.querySelector('.notif-popup');
+    if (!popup) return;
+    popup.style.display = 'none';
+
+    // Première notification après 8 secondes
+    setTimeout(afficherNotif, 8000);
+}
+
+        // Initialization
+        document.addEventListener('DOMContentLoaded', () => {
+            loadTestimonials();
+            setNote(5);
+            loadProducts();
+            loadVideos();
+            loadPosts();
+            loadGallery();
+            initBottomNav();
+            initNotifs();
+            loadBandeau();
+            
+            const heroVidEl = document.querySelector('.hero-video');
+            if(heroVidEl) {
+                heroVidEl.addEventListener('error', function() {
+                    document.getElementById('hero-fallback').style.display = 'block';
+                });
+            }
+
+            // Fix position au chargement et au resize
+            fixFloatingElements();
+            window.addEventListener('resize', fixFloatingElements);
+            window.addEventListener('orientationchange', () => {
+                setTimeout(fixFloatingElements, 300);
+            });
+        });
+
+        // ===== CHAT WIDGET =====
+        document.addEventListener('DOMContentLoaded', function() {
+            const chatBtn = document.getElementById('chat-btn') || document.querySelector('.chat-widget');
+            if (chatBtn) {
+                chatBtn.addEventListener('click', function() {
+                    const existing = document.getElementById('chat-iframe-wrap');
+                    const existingOverlay = document.getElementById('chat-overlay');
+                    if (existing) {
+                        existing.remove();
+                        if (existingOverlay) existingOverlay.remove();
+                        return;
+                    }
+
+                    const isMobile = window.innerWidth <= 768;
+                    const wrap = document.createElement('div');
+                    wrap.id = 'chat-iframe-wrap';
+
+                    if (isMobile) {
+                        wrap.style.cssText = 'position:fixed;bottom:0;left:0;right:0;width:100%;height:88vh;border-radius:20px 20px 0 0;overflow:hidden;box-shadow:0 -10px 40px rgba(0,0,0,0.8);border:1px solid rgba(201,168,76,0.2);border-bottom:none;z-index:9999;animation:chatSlideUp 0.35s cubic-bezier(0.25,0.8,0.25,1);';
+                        const overlay = document.createElement('div');
+                        overlay.id = 'chat-overlay';
+                        overlay.style.cssText = 'position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:9997;animation:fadeIn 0.3s ease;';
+                        overlay.onclick = () => {
+                            wrap.remove();
+                            overlay.remove();
+                        };
+                        document.body.appendChild(overlay);
+                    } else {
+                        wrap.style.cssText = 'position:fixed;bottom:84px;right:16px;width:320px;height:480px;border-radius:16px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,0.8);border:1px solid rgba(201,168,76,0.2);z-index:9999;animation:chatSlideIn 0.3s ease;';
+                    }
+
+                    const iframe = document.createElement('iframe');
+                    iframe.src = 'chat-service/widget-client.html';
+                    iframe.style.cssText = 'width:100%;height:100%;border:none;background:#060606;';
+                    wrap.appendChild(iframe);
+                    document.body.appendChild(wrap);
+
+                    window.addEventListener('message', function handler(e) {
+                        if (e.data === 'close-chat') {
+                            const w = document.getElementById('chat-iframe-wrap');
+                            const o = document.getElementById('chat-overlay');
+                            if (w) w.remove();
+                            if (o) o.remove();
+                            window.removeEventListener('message', handler);
+                        }
+                    });
+                });
+            }
+        });
+
+    </script>
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="index.html" class="active">Accueil</a>
+        <a href="catalogue.html">Catalogue</a>
+        <a href="commander.html">Commander</a>
+        <a href="rendez-vous.html">Rendez-vous</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <script>
+        const hamburger = document.querySelector('.hamburger');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if(hamburger && mobileMenu) {
+            hamburger.addEventListener('click', () => {
+                mobileMenu.classList.toggle('open');
+                hamburger.classList.toggle('open');
+                hamburger.textContent = mobileMenu.classList.contains('open') ? '✕' : '☰';
+            });
+            document.addEventListener('click', (e) => {
+                if(!hamburger.contains(e.target) && !mobileMenu.contains(e.target)) {
+                    mobileMenu.classList.remove('open');
+                    hamburger.classList.remove('open');
+                    hamburger.textContent = '☰';
+                }
+            });
+        }
+    </script>
+    <script src="js/whatsapp.js"></script>
+</body>
+</html>
